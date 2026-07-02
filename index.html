@@ -144,6 +144,42 @@
     .storage-actions { display:flex; align-items:center; justify-content:space-between; gap:.7rem; margin-top:1rem; }
     .storage-actions > span { color:#8f8a7d; font-size:.67rem; }
 
+    .google-sync-card { grid-column: 1 / -1; min-height: 0; position:relative; overflow:hidden; }
+    .google-sync-card::before { content:''; position:absolute; inset:0; pointer-events:none; background:radial-gradient(circle at 100% 0%, rgba(94,169,104,.13), transparent 34%), linear-gradient(115deg, rgba(246,223,156,.035), transparent 54%); }
+    .google-sync-card > * { position:relative; z-index:1; }
+    .sync-heading { display:flex; align-items:flex-start; justify-content:space-between; gap:1rem; }
+    .sync-status-chip { display:inline-flex; align-items:center; gap:.42rem; min-height:30px; padding:.42rem .64rem; border:1px solid rgba(255,255,255,.12); border-radius:999px; color:#a9a397; background:rgba(7,7,6,.34); font-size:.59rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; white-space:nowrap; }
+    .sync-status-chip::before { content:''; width:.42rem; height:.42rem; border-radius:999px; background:#7e796f; box-shadow:0 0 0 4px rgba(126,121,111,.1); }
+    .sync-status-chip[data-state="connected"] { color:#bde4c9; border-color:rgba(133,213,162,.26); background:rgba(133,213,162,.07); }
+    .sync-status-chip[data-state="connected"]::before { background:var(--success); box-shadow:0 0 0 4px rgba(133,213,162,.1), 0 0 12px rgba(133,213,162,.45); }
+    .sync-status-chip[data-state="pending"] { color:#f0d48c; border-color:rgba(216,173,76,.28); background:rgba(216,173,76,.08); }
+    .sync-status-chip[data-state="pending"]::before { background:var(--gold); box-shadow:0 0 0 4px rgba(216,173,76,.1); }
+    .sync-status-chip[data-state="error"] { color:#ffc0c0; border-color:rgba(253,155,155,.28); background:rgba(253,155,155,.07); }
+    .sync-status-chip[data-state="error"]::before { background:var(--danger); box-shadow:0 0 0 4px rgba(253,155,155,.1); }
+    .google-sync-fields { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(220px,.9fr); gap:.85rem; margin-top:1rem; }
+    .google-sync-fields .form-field { min-width:0; }
+    .google-sync-fields .full { grid-column:1 / -1; }
+    .input-hint { display:block; margin-top:.35rem; color:#817b70; font-size:.61rem; line-height:1.45; }
+    .sync-switch-line { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.78rem .9rem; border:1px solid rgba(255,255,255,.07); border-radius:.9rem; background:rgba(6,6,5,.28); }
+    .sync-switch-line b { display:block; color:#e9e3d4; font-size:.72rem; }
+    .sync-switch-line span { display:block; margin-top:.16rem; color:#817b70; font-size:.62rem; line-height:1.45; }
+    .sync-setup-guide { margin-top:.92rem; border:1px solid rgba(216,173,76,.17); border-radius:.92rem; background:rgba(216,173,76,.055); overflow:hidden; }
+    .sync-setup-guide summary { padding:.78rem .9rem; color:#f2d98e; font-size:.68rem; font-weight:800; letter-spacing:.035em; cursor:pointer; list-style:none; }
+    .sync-setup-guide summary::-webkit-details-marker { display:none; }
+    .sync-setup-guide summary::before { content:'+'; display:inline-grid; place-items:center; width:1.2rem; height:1.2rem; margin-right:.45rem; border:1px solid rgba(246,223,156,.25); border-radius:50%; color:#f6df9c; }
+    .sync-setup-guide[open] summary::before { content:'−'; }
+    .sync-setup-guide ol { margin:0; padding:.05rem 1rem 1rem 2.3rem; color:#aaa294; font-size:.64rem; line-height:1.65; }
+    .sync-setup-guide li + li { margin-top:.35rem; }
+    .sync-setup-guide code { padding:.1rem .28rem; border-radius:.35rem; color:#f6df9c; background:rgba(0,0,0,.28); font-family:'DM Mono',monospace; font-size:.61rem; }
+    .sync-note { display:flex; align-items:flex-start; gap:.58rem; margin-top:.9rem; padding:.75rem .86rem; border:1px solid rgba(140,201,255,.16); border-radius:.82rem; color:#9eb4c3; background:rgba(140,201,255,.05); font-size:.63rem; line-height:1.5; }
+    .sync-note i { margin-top:.08rem; color:var(--info); }
+    .google-sync-actions { display:flex; align-items:center; justify-content:space-between; gap:.75rem; margin-top:1rem; }
+    .google-sync-actions .sync-action-group { display:flex; flex-wrap:wrap; gap:.62rem; }
+    .google-sync-meta { color:#8f8a7d; font-size:.62rem; line-height:1.45; text-align:right; }
+    .google-sync-meta b { display:block; color:#d7d0bf; font-size:.66rem; }
+    .sync-template-link { color:#f5d57e; text-decoration:none; font-weight:800; }
+    .sync-template-link:hover { color:#fff1bd; text-decoration:underline; }
+
     .stat-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; }
     .glass-card { position:relative; overflow:hidden; min-width:0; padding:1.1rem; border:1px solid var(--line); border-radius:var(--radius-lg); background:linear-gradient(135deg,rgba(30,29,24,.78),rgba(12,12,10,.84)); box-shadow:var(--shadow); }
     .glass-card::after { content:''; position:absolute; inset:0; pointer-events:none; background:linear-gradient(135deg,rgba(255,247,216,.04),transparent 35%,transparent 65%,rgba(216,173,76,.035)); }
@@ -458,6 +494,8 @@
     }
     @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration:.01ms !important; transition-duration:.01ms !important; scroll-behavior:auto !important; } }
       @media (max-width:540px) { .storage-actions{align-items:stretch; flex-direction:column;} .storage-actions .danger-button{width:100%;} }
+      @media (max-width:740px) { .google-sync-fields{grid-template-columns:1fr;} .google-sync-actions{align-items:stretch; flex-direction:column;} .google-sync-actions .sync-action-group{display:grid; grid-template-columns:1fr 1fr;} .google-sync-actions .sync-action-group button{width:100%;} .google-sync-meta{text-align:left;} .sync-heading{align-items:flex-start; flex-direction:column;} }
+      @media (max-width:420px) { .google-sync-actions .sync-action-group{grid-template-columns:1fr;} }
   </style>
 </head>
 <body>
@@ -549,6 +587,33 @@
           <div class="settings-grid">
             <article class="glass-card settings-card"><div class="card-heading"><div><h3>Profil pengemudi</h3><p>Informasi yang tampil pada dashboard.</p></div></div><form class="target-form" id="profileForm" novalidate><div class="form-field"><label for="profileName">Nama panggilan</label><input class="input" id="profileName" required /></div><div class="form-field"><label for="profileVehicle">Kendaraan</label><input class="input" id="profileVehicle" required /></div><div class="form-field"><label for="profilePlate">Nomor polisi</label><input class="input" id="profilePlate" required /></div><button class="primary-button" type="submit"><i class="fa-solid fa-floppy-disk"></i> Simpan Profil</button></form></article>
             <article class="glass-card settings-card"><div class="card-heading"><div><h3>Preferensi</h3><p>Kendalikan fitur pencatatan yang kamu gunakan.</p></div></div><div class="switch-row"><div class="switch-copy"><b>Notifikasi target</b><span>Pengingat ketika progres target masih rendah.</span></div><label class="switch"><input type="checkbox" id="targetNotification"><span class="slider"></span></label></div><div class="switch-row"><div class="switch-copy"><b>Biaya rutin</b><span>Tampilkan pengingat biaya seperti bensin atau parkir.</span></div><label class="switch"><input type="checkbox" id="expenseReminder"><span class="slider"></span></label></div><div class="switch-row"><div class="switch-copy"><b>Ringkasan harian</b><span>Simpan rekap penutupan hari secara otomatis.</span></div><label class="switch"><input type="checkbox" id="dailySummary"><span class="slider"></span></label></div><div class="local-storage-panel"><div class="local-storage-icon"><i class="fa-solid fa-hard-drive"></i></div><div class="local-storage-copy"><b>Penyimpanan otomatis di perangkat</b><span id="storageStatus">Data disimpan secara lokal di browser ini.</span></div></div><div class="storage-actions"><span id="storageMeta">0 transaksi tersimpan</span><button class="danger-button" id="resetDataBtn"><i class="fa-solid fa-trash-can"></i> Hapus Semua Data</button></div></article>
+            <article class="glass-card settings-card google-sync-card">
+              <div class="sync-heading">
+                <div class="card-heading"><div><h3>Google Sheets Sync</h3><p>Cadangkan transaksi, target, dan ringkasan harian ke spreadsheet pribadi Anda.</p></div></div>
+                <span class="sync-status-chip" id="googleSheetsChip" data-state="disconnected">Belum terhubung</span>
+              </div>
+              <form id="googleSheetsForm" class="target-form" novalidate>
+                <div class="google-sync-fields">
+                  <div class="form-field"><label for="googleSheetsEndpoint">URL Web App Google Apps Script</label><input class="input" id="googleSheetsEndpoint" type="url" inputmode="url" autocomplete="off" placeholder="https://script.google.com/macros/s/.../exec" /><span class="input-hint">Gunakan URL deployment yang berakhiran <code>/exec</code>.</span></div>
+                  <div class="form-field"><label for="googleSheetsToken">Kode sinkronisasi</label><input class="input" id="googleSheetsToken" type="password" autocomplete="new-password" placeholder="Kode rahasia dari Apps Script" /><span class="input-hint">Disimpan lokal pada perangkat ini, bukan ke spreadsheet.</span></div>
+                  <div class="form-field full"><div class="sync-switch-line"><div><b>Sinkronisasi otomatis</b><span>Kirim pembaruan setelah transaksi, target, profil, atau preferensi disimpan.</span></div><label class="switch"><input type="checkbox" id="googleSheetsAutoSync"><span class="slider"></span></label></div></div>
+                </div>
+                <details class="sync-setup-guide">
+                  <summary>Setup Google Sheets sekali saja</summary>
+                  <ol>
+                    <li>Buat Google Sheet baru, lalu salin <a class="sync-template-link" href="ridelog-google-sheets-sync.gs" download>template Apps Script</a> yang tersedia satu folder dengan aplikasi ini.</li>
+                    <li>Pada Google Sheet, buka <code>Extensions → Apps Script</code>, tempel skrip tersebut, lalu isi <code>SPREADSHEET_ID</code> dan <code>SYNC_TOKEN</code>.</li>
+                    <li>Pilih <code>Deploy → New deployment → Web app</code>; jalankan sebagai pemilik spreadsheet dan beri akses sesuai kebutuhan Web App. Salin URL yang berakhir <code>/exec</code>.</li>
+                    <li>Masukkan URL dan kode sinkronisasi di atas, simpan koneksi, lalu tekan <b>Sinkronkan Sekarang</b>.</li>
+                  </ol>
+                </details>
+                <div class="sync-note"><i class="fa-solid fa-shield-halved"></i><span>Data tetap tersimpan di perangkat Anda. Google Sheets berfungsi sebagai salinan cadangan. Karena browser tidak dapat membaca respons Web App lintas-domain secara aman, status “dikirim” perlu dikonfirmasi dengan melihat spreadsheet Anda.</span></div>
+                <div class="google-sync-actions">
+                  <div class="sync-action-group"><button class="primary-button" type="submit"><i class="fa-solid fa-link"></i> Simpan Koneksi</button><button class="secondary-button" type="button" id="syncGoogleSheetsButton"><i class="fa-solid fa-cloud-arrow-up"></i> Sinkronkan Sekarang</button><button class="danger-button" type="button" id="disconnectGoogleSheetsButton" hidden><i class="fa-solid fa-link-slash"></i> Putuskan</button></div>
+                  <div class="google-sync-meta" id="googleSheetsStatus"><b>Belum terhubung</b><span>Masukkan URL Web App dan kode sinkronisasi.</span></div>
+                </div>
+              </form>
+            </article>
           </div>
         </section>
       </div>
@@ -584,6 +649,8 @@
       const LEGACY_STORAGE_KEY = 'ridelog-driver-dashboard-v1';
       // Versi ledger menjaga migrasi target per tanggal tetap deterministik.
       const TARGET_LEDGER_SCHEMA_VERSION = 5;
+      const GOOGLE_SHEETS_SYNC_SCHEMA_VERSION = 1;
+      const GOOGLE_SHEETS_APP_PATTERN = /^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/(?:exec)(?:[?#].*)?$/i;
       const INCOME_CATEGORIES = ['GoCar', 'GrabCar', 'Maxim', 'inDrive', 'GoRide', 'GrabBike', 'ShopeeFood', 'GoFood', 'GrabFood', 'Bonus / Insentif', 'Pendapatan Lain'];
       const EXPENSE_CATEGORIES = ['Sewa Mobil', 'Bensin', 'Tol', 'Parkir', 'Makan & Minum', 'Servis Kendaraan', 'Pulsa / Data', 'Cuci Kendaraan', 'Biaya Lain'];
       const PAGE_META = {
@@ -645,12 +712,29 @@
       const escapeHtml = (value = '') => String(value).replace(/[&<>'"]/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', "'":'&#39;', '"':'&quot;' }[char]));
       const validISODate = (value) => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value);
 
+      function defaultGoogleSheetsIntegration() {
+        return { endpoint:'', token:'', autoSync:false, lastSyncAt:'', lastSyncStatus:'disconnected', lastSyncMessage:'' };
+      }
       function emptyState() {
         return {
           profile: { name:'', vehicle:'', plate:'' },
           target: { profitGoal:0, trips:0, message:'', startDate:null, history:{}, ledgerVersion:TARGET_LEDGER_SCHEMA_VERSION },
           preferences: { targetNotification:true, expenseReminder:true, dailySummary:true },
+          integrations: { googleSheets: defaultGoogleSheetsIntegration() },
           transactions: []
+        };
+      }
+      function normalizeGoogleSheetsIntegration(raw = {}) {
+        const endpoint = typeof raw.endpoint === 'string' ? raw.endpoint.trim() : '';
+        const safeEndpoint = GOOGLE_SHEETS_APP_PATTERN.test(endpoint) ? endpoint : '';
+        const statuses = new Set(['disconnected', 'pending', 'connected', 'error']);
+        return {
+          endpoint: safeEndpoint,
+          token: typeof raw.token === 'string' ? raw.token.trim().slice(0, 240) : '',
+          autoSync: Boolean(raw.autoSync),
+          lastSyncAt: typeof raw.lastSyncAt === 'string' ? raw.lastSyncAt : '',
+          lastSyncStatus: statuses.has(raw.lastSyncStatus) ? raw.lastSyncStatus : (safeEndpoint ? 'pending' : 'disconnected'),
+          lastSyncMessage: typeof raw.lastSyncMessage === 'string' ? raw.lastSyncMessage.slice(0, 320) : ''
         };
       }
       function normalizeTarget(rawTarget = {}, transactions = []) {
@@ -741,6 +825,7 @@
           profile: { name:typeof profile.name === 'string' ? profile.name : '', vehicle:typeof profile.vehicle === 'string' ? profile.vehicle : '', plate:typeof profile.plate === 'string' ? profile.plate : '' },
           target: normalizeTarget(source.target, transactions),
           preferences: { ...base.preferences, ...(source.preferences && typeof source.preferences === 'object' ? source.preferences : {}) },
+          integrations: { googleSheets: normalizeGoogleSheetsIntegration(source.integrations && typeof source.integrations === 'object' ? source.integrations.googleSheets : {}) },
           transactions
         };
       }
@@ -812,18 +897,152 @@
       // Date selected on Target Harian. It changes only the view/form, never another day’s snapshot.
       let selectedTargetDate = todayISO();
       let toastTimer;
+      let googleSyncTimer = null;
+      let googleSyncInFlight = false;
       let confirmationResolver = null;
       let confirmationOrigin = null;
+      function googleSheetsConfig() {
+        if (!state.integrations || typeof state.integrations !== 'object') state.integrations = {};
+        state.integrations.googleSheets = normalizeGoogleSheetsIntegration(state.integrations.googleSheets || {});
+        return state.integrations.googleSheets;
+      }
+      function googleSheetsIsConfigured(config = googleSheetsConfig()) {
+        return Boolean(config.endpoint && config.token && GOOGLE_SHEETS_APP_PATTERN.test(config.endpoint));
+      }
+      function syncDateTimeText(value) {
+        if (!value) return 'Belum pernah dikirim.';
+        const date = new Date(value);
+        if (Number.isNaN(date.getTime())) return 'Belum pernah dikirim.';
+        return new Intl.DateTimeFormat('id-ID', { day:'2-digit', month:'short', year:'numeric', hour:'2-digit', minute:'2-digit', hour12:false }).format(date);
+      }
       function updateStorageStatus(status = 'Tersimpan otomatis di perangkat ini.') {
         const statusNode = $('#storageStatus');
         const metaNode = $('#storageMeta');
         if (statusNode) statusNode.textContent = status;
         if (metaNode) metaNode.textContent = `${state.transactions.length} transaksi tersimpan`;
       }
-      function persist() {
+      function renderGoogleSheetsUI() {
+        const config = googleSheetsConfig();
+        const endpointInput = $('#googleSheetsEndpoint');
+        const tokenInput = $('#googleSheetsToken');
+        const autoSyncInput = $('#googleSheetsAutoSync');
+        if (!endpointInput || !tokenInput || !autoSyncInput) return;
+        if (document.activeElement !== endpointInput) endpointInput.value = config.endpoint;
+        if (document.activeElement !== tokenInput) tokenInput.value = config.token;
+        autoSyncInput.checked = Boolean(config.autoSync);
+
+        const connected = googleSheetsIsConfigured(config);
+        const chip = $('#googleSheetsChip');
+        const status = $('#googleSheetsStatus');
+        const disconnect = $('#disconnectGoogleSheetsButton');
+        const syncButton = $('#syncGoogleSheetsButton');
+        let stateLabel = 'Belum terhubung';
+        let stateName = 'disconnected';
+        let detail = 'Masukkan URL Web App dan kode sinkronisasi.';
+        if (connected) {
+          stateName = config.lastSyncStatus === 'error' ? 'error' : (config.lastSyncStatus === 'pending' ? 'pending' : 'connected');
+          stateLabel = config.lastSyncStatus === 'error' ? 'Perlu perhatian' : (config.lastSyncStatus === 'pending' ? 'Siap disinkronkan' : 'Terhubung');
+          detail = config.lastSyncStatus === 'error'
+            ? (config.lastSyncMessage || 'Pengiriman sebelumnya gagal sebelum mencapai endpoint.')
+            : (config.lastSyncAt ? `Terakhir dikirim ${syncDateTimeText(config.lastSyncAt)}.` : 'Koneksi tersimpan. Kirim data pertama Anda kapan saja.');
+        }
+        if (chip) { chip.dataset.state = stateName; chip.textContent = stateLabel; }
+        if (status) status.innerHTML = `<b>${stateLabel}</b><span>${escapeHtml(detail)}</span>`;
+        if (disconnect) disconnect.hidden = !connected;
+        if (syncButton) syncButton.disabled = !connected || googleSyncInFlight;
+      }
+      function buildGoogleSheetsPayload() {
+        const historyDates = dailyHistoryDates().sort();
+        const targetRows = Object.entries(state.target.history || {})
+          .filter(([date]) => validISODate(date))
+          .sort(([left], [right]) => left.localeCompare(right))
+          .map(([date, item]) => ({
+            date,
+            profitGoal: number(item.profitGoal),
+            tripsGoal: number(item.trips),
+            message: String(item.message || ''),
+            savedAt: String(item.savedAt || '')
+          }));
+        const dailyRows = historyDates.map(date => {
+          const plan = targetPlan(date);
+          return {
+            date,
+            income: plan.income,
+            expense: plan.expense,
+            netAfterExpense: plan.netAfterExpense,
+            targetProfit: plan.profitGoal,
+            tripsTarget: plan.tripsGoal,
+            tripsActual: plan.trips,
+            carryoverIn: plan.carryover,
+            totalIncomeRequired: plan.minimumIncome,
+            finalBalance: plan.finalBalance,
+            shortfallToNextDay: plan.remaining,
+            targetConfigured: plan.baseConfigured ? 'Ya' : 'Tidak'
+          };
+        });
+        return {
+          action: 'ridelog_sync',
+          schemaVersion: GOOGLE_SHEETS_SYNC_SCHEMA_VERSION,
+          sentAt: new Date().toISOString(),
+          syncToken: googleSheetsConfig().token,
+          data: {
+            profile: { ...state.profile },
+            transactions: [...state.transactions].sort((left, right) => `${left.date} ${left.time || ''}`.localeCompare(`${right.date} ${right.time || ''}`)),
+            targets: targetRows,
+            dailySummary: dailyRows,
+            app: { name:'RIDELOG', localTransactionCount: state.transactions.length, timezone: Intl.DateTimeFormat().resolvedOptions().timeZone || 'Asia/Jakarta' }
+          }
+        };
+      }
+      async function syncGoogleSheets({ silent = false } = {}) {
+        const config = googleSheetsConfig();
+        if (!googleSheetsIsConfigured(config)) {
+          if (!silent) showToast('Koneksi belum lengkap', 'Masukkan URL Web App Google Apps Script dan kode sinkronisasi terlebih dahulu.', 'warning');
+          renderGoogleSheetsUI();
+          return false;
+        }
+        if (googleSyncInFlight) return false;
+        googleSyncInFlight = true;
+        config.lastSyncStatus = 'pending';
+        config.lastSyncMessage = 'Data sedang dikirim ke Google Sheets.';
+        persist({ skipGoogleSync:true });
+        renderGoogleSheetsUI();
+        try {
+          const payload = buildGoogleSheetsPayload();
+          await fetch(config.endpoint, {
+            method:'POST',
+            mode:'no-cors',
+            headers:{ 'Content-Type':'text/plain;charset=utf-8' },
+            body: JSON.stringify(payload)
+          });
+          config.lastSyncAt = new Date().toISOString();
+          config.lastSyncStatus = 'connected';
+          config.lastSyncMessage = 'Permintaan sinkronisasi telah dikirim. Konfirmasi data pada Google Sheet Anda.';
+          persist({ skipGoogleSync:true });
+          if (!silent) showToast('Data dikirim ke Google Sheets', 'Buka spreadsheet untuk mengonfirmasi transaksi, target, dan ringkasan sudah masuk.', 'success');
+          return true;
+        } catch (error) {
+          config.lastSyncStatus = 'error';
+          config.lastSyncMessage = 'Browser tidak dapat mengirim data. Periksa koneksi internet dan URL Web App.';
+          persist({ skipGoogleSync:true });
+          if (!silent) showToast('Sinkronisasi belum terkirim', 'Periksa internet atau URL Web App Google Apps Script.', 'error');
+          return false;
+        } finally {
+          googleSyncInFlight = false;
+          renderGoogleSheetsUI();
+        }
+      }
+      function scheduleGoogleSheetsSync() {
+        const config = googleSheetsConfig();
+        if (!config.autoSync || !googleSheetsIsConfigured(config)) return;
+        window.clearTimeout(googleSyncTimer);
+        googleSyncTimer = window.setTimeout(() => syncGoogleSheets({ silent:true }), 1100);
+      }
+      function persist({ skipGoogleSync = false } = {}) {
         try {
           localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
           updateStorageStatus('Tersimpan otomatis di perangkat ini.');
+          if (!skipGoogleSync) scheduleGoogleSheetsSync();
           return true;
         } catch (error) {
           updateStorageStatus('Penyimpanan lokal tidak tersedia pada browser ini.');
@@ -999,6 +1218,7 @@
         $('#expenseReminder').checked = Boolean(state.preferences.expenseReminder);
         $('#dailySummary').checked = Boolean(state.preferences.dailySummary);
         updateStorageStatus();
+        renderGoogleSheetsUI();
         $$('.nav-item[data-page="dashboard"] .nav-copy small').forEach(el => el.textContent = 'Ringkasan hari ini');
       }
       function renderHeader() { $('#todayDate').textContent = dateText(todayISO(), true); }
@@ -1404,6 +1624,50 @@
         showToast('Profil diperbarui', 'Informasi driver telah tersimpan di perangkat ini.', 'success');
       });
       ['targetNotification','expenseReminder','dailySummary'].forEach(key=>$('#'+key).addEventListener('change',e=>{ state.preferences[key]=e.target.checked; persist(); showToast('Preferensi disimpan','Pengaturan aplikasi telah diperbarui.'); }));
+      $('#googleSheetsForm').addEventListener('submit', async event => {
+        event.preventDefault();
+        const endpoint = $('#googleSheetsEndpoint').value.trim().replace(/\/+$/, '');
+        const token = $('#googleSheetsToken').value.trim();
+        const autoSync = $('#googleSheetsAutoSync').checked;
+        if (!GOOGLE_SHEETS_APP_PATTERN.test(endpoint)) {
+          showToast('URL Web App belum valid', 'Gunakan URL deployment Google Apps Script yang berakhir dengan /exec.', 'warning');
+          focusInput('#googleSheetsEndpoint');
+          return;
+        }
+        if (!token) {
+          showToast('Kode sinkronisasi belum diisi', 'Masukkan kode rahasia yang sama dengan SYNC_TOKEN pada Apps Script.', 'warning');
+          focusInput('#googleSheetsToken');
+          return;
+        }
+        const current = googleSheetsConfig();
+        state.integrations.googleSheets = {
+          ...current,
+          endpoint,
+          token,
+          autoSync,
+          lastSyncStatus: current.endpoint === endpoint && current.token === token ? current.lastSyncStatus : 'pending',
+          lastSyncMessage: current.endpoint === endpoint && current.token === token ? current.lastSyncMessage : 'Koneksi baru disimpan. Tekan Sinkronkan Sekarang untuk mengirim data pertama.'
+        };
+        persist({ skipGoogleSync:true });
+        renderGoogleSheetsUI();
+        showToast('Koneksi Google Sheets disimpan', autoSync ? 'Sinkronisasi otomatis akan berjalan setelah data berubah.' : 'Tekan Sinkronkan Sekarang untuk mengirim data.', 'success');
+        if (autoSync) await syncGoogleSheets({ silent:true });
+      });
+      $('#syncGoogleSheetsButton').addEventListener('click', () => syncGoogleSheets());
+      $('#disconnectGoogleSheetsButton').addEventListener('click', async () => {
+        const approved = await requestConfirmation({
+          title:'Putuskan Google Sheets?',
+          message:'URL dan kode sinkronisasi akan dihapus dari perangkat ini. Data yang sudah ada di Google Sheet tidak dihapus.',
+          confirmLabel:'Putuskan koneksi',
+          icon:'fa-link-slash',
+          tone:'danger'
+        });
+        if (!approved) return;
+        state.integrations.googleSheets = defaultGoogleSheetsIntegration();
+        persist({ skipGoogleSync:true });
+        renderGoogleSheetsUI();
+        showToast('Koneksi diputuskan', 'Pengaturan Google Sheets telah dihapus dari perangkat ini. Data di spreadsheet tetap aman.', 'success');
+      });
       $('#resetDataBtn').addEventListener('click', async ()=>{
         const approved = await requestConfirmation({
           title: 'Hapus semua data?',
@@ -1413,9 +1677,11 @@
           tone: 'danger'
         });
         if (!approved) return;
+        const savedIntegration = { ...googleSheetsConfig(), autoSync:false, lastSyncStatus: googleSheetsIsConfigured(googleSheetsConfig()) ? 'pending' : 'disconnected', lastSyncMessage:'Data lokal dihapus. Google Sheet tidak diubah dan sinkronisasi otomatis dinonaktifkan.' };
         state = emptyState();
+        state.integrations.googleSheets = savedIntegration;
         try { localStorage.removeItem(STORAGE_KEY); localStorage.removeItem(LEGACY_STORAGE_KEY); } catch (error) {}
-        persist();
+        persist({ skipGoogleSync:true });
         activeFilter = 'all';
         selectedTargetDate = todayISO();
         $('#transactionDateFilter').value = '';
