@@ -328,11 +328,91 @@
     .confirmation-actions { justify-content:center; margin-top:1.35rem; }
     .confirmation-actions button { min-width:128px; }
 
+
+    .page-intro-actions { display:flex; align-items:flex-end; justify-content:flex-end; flex-wrap:wrap; gap:.65rem; }
+    .date-control { min-width:220px; display:grid; gap:.34rem; }
+    .date-control > span { color:#a9a294; font-size:.61rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+    .date-control .input { min-height:40px; }
+    .target-date-status { display:flex; align-items:center; gap:.58rem; margin:-.45rem 0 1rem; padding:.72rem .82rem; border:1px solid rgba(246,223,156,.14); border-radius:.9rem; color:#a49e91; background:rgba(7,7,6,.28); font-size:.69rem; line-height:1.45; }
+    .target-date-status i { color:#e4bc57; }
+    .target-date-status b { color:#eee5cc; }
+    .target-chase-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.78rem; margin:0 0 1rem; }
+    .target-chase-card { position:relative; min-width:0; overflow:hidden; padding:1rem; border:1px solid rgba(255,255,255,.08); border-radius:1rem; background:linear-gradient(145deg,rgba(34,32,26,.76),rgba(10,10,8,.82)); box-shadow:inset 0 1px 0 rgba(255,255,255,.035),0 12px 24px rgba(0,0,0,.10); }
+    .target-chase-card::before { content:''; position:absolute; inset:0 auto 0 0; width:3px; background:linear-gradient(180deg,transparent,#d8ad4c,transparent); opacity:.72; }
+    .target-chase-card--carry::before { background:linear-gradient(180deg,transparent,#d59662,transparent); }
+    .target-chase-card--primary { border-color:rgba(246,223,156,.28); background:radial-gradient(circle at 100% 0%,rgba(246,223,156,.15),transparent 48%),linear-gradient(145deg,rgba(63,50,25,.83),rgba(19,17,11,.94)); box-shadow:0 16px 30px rgba(0,0,0,.17), inset 0 1px 0 rgba(255,255,255,.06); }
+    .target-chase-card--primary::before { width:4px; opacity:1; background:linear-gradient(180deg,#f6df9c,#d8ad4c,#a86f18); }
+    .target-chase-label { display:flex; align-items:center; gap:.42rem; color:#948d7f; font-size:.58rem; font-weight:800; letter-spacing:.075em; line-height:1.35; text-transform:uppercase; }
+    .target-chase-label i { color:#e7c46b; }
+    .target-chase-card strong { display:block; overflow:hidden; margin-top:.72rem; color:#fff2d0; font-family:'Playfair Display',serif; font-size:clamp(1.3rem,2.1vw,1.8rem); line-height:1.05; text-overflow:ellipsis; white-space:nowrap; }
+    .target-chase-card p { min-height:1.95rem; margin:.5rem 0 0; color:#817a6d; font-size:.62rem; line-height:1.45; }
+    .target-chase-card--primary strong { color:#f8dea0; }
+    .target-form-status { min-height:1.05rem; margin-top:-.24rem; color:#8f887b; font-size:.64rem; line-height:1.45; }
+    .target-form-status.is-saved { color:#bde4c9; }
+    .target-form-status.is-empty { color:#9a9489; }
+    /* Histori Harian — premium ledger cards */
+    .daily-history-hint { display:flex; align-items:flex-start; gap:.55rem; margin:-.42rem 0 1rem; padding:.82rem .95rem; border:1px solid rgba(246,223,156,.13); border-radius:1rem; color:#958f82; background:linear-gradient(135deg,rgba(216,173,76,.07),rgba(7,7,6,.22)); font-size:.7rem; line-height:1.55; }
+    .daily-history-hint > i { flex:0 0 auto; margin-top:.12rem; color:#e4bc57; }
+    .daily-history-overview { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.78rem; margin-bottom:1rem; }
+    .daily-history-overview-card { position:relative; min-width:0; overflow:hidden; padding:.92rem 1rem; border:1px solid rgba(255,255,255,.08); border-radius:1rem; background:linear-gradient(145deg,rgba(34,32,26,.68),rgba(10,10,8,.77)); box-shadow:inset 0 1px 0 rgba(255,255,255,.04),0 12px 28px rgba(0,0,0,.12); }
+    .daily-history-overview-card::after { content:''; position:absolute; inset:0 auto 0 0; width:2px; background:linear-gradient(180deg,transparent,#d8ad4c,transparent); opacity:.82; }
+    .daily-history-overview-card span { display:flex; align-items:center; gap:.4rem; color:#8f897c; font-size:.58rem; font-weight:800; letter-spacing:.09em; text-transform:uppercase; }
+    .daily-history-overview-card span i { color:#e7c46b; }
+    .daily-history-overview-card b { display:block; overflow:hidden; margin-top:.6rem; color:#f8efd9; font-family:'Playfair Display',serif; font-size:clamp(1.15rem,1.85vw,1.55rem); line-height:1; text-overflow:ellipsis; white-space:nowrap; }
+    .daily-history-overview-card p { margin:.4rem 0 0; color:#777166; font-size:.61rem; line-height:1.45; }
+    .daily-history-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(305px,1fr)); gap:1rem; }
+    .daily-ledger-card { position:relative; min-width:0; overflow:hidden; padding:1.08rem; border:1px solid rgba(255,255,255,.085); border-radius:1.35rem; background:radial-gradient(circle at 100% 0%,rgba(246,223,156,.075),transparent 36%),linear-gradient(145deg,rgba(42,39,31,.76),rgba(11,11,9,.91)); box-shadow:inset 0 1px 0 rgba(255,255,255,.052),0 18px 38px rgba(0,0,0,.18); transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease; isolation:isolate; }
+    .daily-ledger-card::before { content:''; position:absolute; inset:0; z-index:-1; opacity:.72; pointer-events:none; background:linear-gradient(125deg,rgba(255,248,221,.075),transparent 32%,transparent 72%,rgba(216,173,76,.08)); }
+    .daily-ledger-card::after { content:''; position:absolute; top:1rem; bottom:1rem; left:0; width:3px; border-radius:0 3px 3px 0; background:linear-gradient(180deg,transparent,#d8ad4c,transparent); }
+    .daily-ledger-card.is-negative::after { background:linear-gradient(180deg,transparent,#f09090,transparent); }
+    .daily-ledger-card.is-neutral::after { background:linear-gradient(180deg,transparent,#949084,transparent); }
+    .daily-ledger-card.is-today { border-color:rgba(246,223,156,.28); box-shadow:0 22px 44px rgba(0,0,0,.24),0 0 0 1px rgba(216,173,76,.045),inset 0 1px 0 rgba(255,255,255,.07); }
+    .daily-ledger-card:hover { transform:translateY(-4px); border-color:rgba(246,223,156,.34); box-shadow:0 26px 48px rgba(0,0,0,.29),0 0 28px rgba(216,173,76,.075),inset 0 1px 0 rgba(255,255,255,.065); }
+    .daily-ledger-head { display:flex; align-items:flex-start; justify-content:space-between; gap:.75rem; }
+    .daily-ledger-date { display:flex; align-items:center; gap:.68rem; min-width:0; }
+    .daily-ledger-date-orb { width:2.42rem; height:2.42rem; display:grid; place-items:center; flex:0 0 auto; border:1px solid rgba(246,223,156,.2); border-radius:.82rem; color:#f4d77e; background:linear-gradient(145deg,rgba(216,173,76,.18),rgba(6,6,5,.46)); box-shadow:inset 0 1px 0 rgba(255,255,255,.07); font-family:'Playfair Display',serif; font-size:.88rem; font-weight:700; }
+    .daily-ledger-date-copy { min-width:0; }
+    .daily-ledger-date-copy small { display:block; overflow:hidden; color:#8c8578; font-size:.56rem; font-weight:800; letter-spacing:.095em; text-overflow:ellipsis; text-transform:uppercase; white-space:nowrap; }
+    .daily-ledger-date-copy h3 { margin:.2rem 0 0; overflow:hidden; color:#f8f1df; font-family:'Playfair Display',serif; font-size:1.03rem; line-height:1.12; text-overflow:ellipsis; white-space:nowrap; }
+    .daily-ledger-status { display:inline-flex; align-items:center; gap:.34rem; max-width:46%; min-height:1.7rem; padding:.3rem .48rem; border:1px solid rgba(255,255,255,.1); border-radius:999px; color:#b9b2a2; background:rgba(6,6,5,.34); font-size:.55rem; font-weight:800; letter-spacing:.065em; text-transform:uppercase; white-space:nowrap; }
+    .daily-ledger-status i { color:#d9b258; }
+    .daily-ledger-status.is-positive { color:#bce5c8; border-color:rgba(133,213,162,.2); background:rgba(133,213,162,.075); }
+    .daily-ledger-status.is-positive i { color:#9ae2b3; }
+    .daily-ledger-status.is-negative { color:#ffc3c3; border-color:rgba(253,155,155,.21); background:rgba(253,155,155,.075); }
+    .daily-ledger-status.is-negative i { color:#ffc2c2; }
+    .daily-ledger-hero { margin-top:1.15rem; padding:.88rem .9rem; border:1px solid rgba(255,255,255,.07); border-radius:1rem; background:linear-gradient(135deg,rgba(7,7,6,.42),rgba(255,255,255,.016)); }
+    .daily-ledger-hero span { display:flex; align-items:center; gap:.38rem; color:#8e877a; font-size:.57rem; font-weight:800; letter-spacing:.09em; text-transform:uppercase; }
+    .daily-ledger-hero span i { color:#e3bd5c; }
+    .daily-ledger-hero strong { display:block; margin-top:.55rem; color:#f8df9d; font-family:'Playfair Display',serif; font-size:clamp(1.55rem,2.5vw,2rem); line-height:1; letter-spacing:.01em; }
+    .daily-ledger-card.is-negative .daily-ledger-hero strong { color:#ffc1c1; }
+    .daily-ledger-card.is-neutral .daily-ledger-hero strong { color:#ded7c4; }
+    .daily-ledger-hero p { margin:.42rem 0 0; color:#817a6e; font-size:.6rem; line-height:1.45; }
+    .daily-ledger-progress-wrap { display:flex; align-items:center; gap:.62rem; margin-top:.85rem; }
+    .daily-ledger-progress { height:7px; flex:1; overflow:hidden; border-radius:999px; background:rgba(255,255,255,.07); box-shadow:inset 0 1px 3px rgba(0,0,0,.36); }
+    .daily-ledger-progress > span { display:block; height:100%; border-radius:inherit; background:linear-gradient(90deg,#b77d22,#f2d275,#d5a03b); box-shadow:0 0 12px rgba(216,173,76,.26); }
+    .daily-ledger-card.is-negative .daily-ledger-progress > span { background:linear-gradient(90deg,#aa5e5e,#ffb0b0); box-shadow:0 0 12px rgba(253,155,155,.18); }
+    .daily-ledger-progress-wrap b { min-width:2.55rem; color:#c8c0ad; font-family:'DM Mono',monospace; font-size:.61rem; text-align:right; }
+    .daily-ledger-metrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.56rem; margin-top:.9rem; }
+    .daily-ledger-metric { min-width:0; padding:.66rem .7rem; border:1px solid rgba(255,255,255,.06); border-radius:.82rem; background:rgba(6,6,5,.26); }
+    .daily-ledger-metric span { display:flex; align-items:center; gap:.32rem; overflow:hidden; color:#7f786d; font-size:.55rem; font-weight:800; letter-spacing:.065em; text-overflow:ellipsis; text-transform:uppercase; white-space:nowrap; }
+    .daily-ledger-metric span i { color:#bdb29a; }
+    .daily-ledger-metric b { display:block; overflow:hidden; margin-top:.36rem; color:#e8e0cc; font-size:.74rem; text-overflow:ellipsis; white-space:nowrap; }
+    .daily-ledger-metric--income b { color:#a8e7bd; }
+    .daily-ledger-metric--expense b { color:#ffc2c2; }
+    .daily-ledger-metric--target b { color:#f3d581; }
+    .daily-ledger-metric--carry b { color:#d9c8a1; }
+    .daily-ledger-footer { display:flex; align-items:center; justify-content:space-between; gap:.7rem; margin-top:1rem; padding-top:.85rem; border-top:1px solid rgba(255,255,255,.065); }
+    .daily-ledger-footer-copy { display:flex; align-items:center; gap:.35rem; min-width:0; color:#777166; font-size:.6rem; }
+    .daily-ledger-footer-copy i { color:#d7ad4e; }
+    .daily-ledger-footer-copy b { overflow:hidden; color:#aca595; font-weight:700; text-overflow:ellipsis; white-space:nowrap; }
+    .daily-history-actions { display:flex; align-items:center; justify-content:flex-end; gap:.38rem; }
+    .daily-history-actions .table-action { width:auto; min-width:33px; min-height:33px; padding:0 .58rem; gap:.36rem; font-size:.6rem; border-radius:.72rem; }
+
     .mobile-overlay { position:fixed; inset:0; z-index:19; display:none; background:rgba(0,0,0,.56); backdrop-filter:blur(3px); }
 
     .currency-input { font-variant-numeric: tabular-nums; letter-spacing:.015em; }
 
-    @media (max-width: 1180px) { .stat-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .dashboard-grid,.bottom-grid,.report-layout,.target-layout { grid-template-columns:1fr; } .goal-card { min-height:310px; } .settings-grid { grid-template-columns:1fr; } }
+    @media (max-width: 1180px) { .stat-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .dashboard-grid,.bottom-grid,.report-layout,.target-layout { grid-template-columns:1fr; } .target-chase-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .goal-card { min-height:310px; } .settings-grid { grid-template-columns:1fr; } }
     @media (max-width: 820px) {
       .sidebar { position:fixed; left:0; top:0; transform:translateX(-105%); transition:transform .3s ease; }
       .sidebar.open { transform:translateX(0); }
@@ -345,6 +425,8 @@
       .live-pill { font-size:.58rem; padding:.52rem .62rem; }
       .page-intro { align-items:flex-start; flex-direction:column; }
       .page-intro > div { width:100%; }
+      .page-intro-actions { width:100%; align-items:stretch; justify-content:stretch; }
+      .date-control { width:100%; min-width:0; }
     }
     @media (max-width: 600px) {
       .stat-grid { grid-template-columns:1fr; gap:.75rem; }
@@ -363,8 +445,16 @@
       .target-figure { gap:.85rem; }
       .target-figure strong { font-size:1.85rem; }
       .target-breakdown { grid-template-columns:1fr 1fr; }
+      .target-chase-grid { grid-template-columns:1fr 1fr; gap:.65rem; }
+      .target-chase-card { padding:.86rem; }
       .report-grid { grid-template-columns:1fr; }
       .mini-bar-row { grid-template-columns:75px minmax(0,1fr) 64px; gap:.45rem; }
+      .daily-history-overview { grid-template-columns:1fr; gap:.62rem; }
+      .daily-history-grid { grid-template-columns:1fr; gap:.78rem; }
+      .daily-ledger-card { padding:.95rem; }
+      .daily-ledger-status { max-width:52%; }
+      .daily-history-actions { justify-content:flex-end; }
+      .daily-history-actions .table-action span { display:none; }
     }
     @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration:.01ms !important; transition-duration:.01ms !important; scroll-behavior:auto !important; } }
       @media (max-width:540px) { .storage-actions{align-items:stretch; flex-direction:column;} .storage-actions .danger-button{width:100%;} }
@@ -381,7 +471,8 @@
       <nav class="nav" id="navMenu">
         <button class="nav-item active" data-page="dashboard"><span class="nav-icon"><i class="fa-solid fa-chart-pie"></i></span><span class="nav-copy"><b>Dashboard</b><small>Ringkasan hari ini</small></span></button>
         <button class="nav-item" data-page="transactions"><span class="nav-icon"><i class="fa-solid fa-receipt"></i></span><span class="nav-copy"><b>Transaksi</b><small>Masuk & keluar</small></span><span class="nav-badge" id="transactionCount">0</span></button>
-        <button class="nav-item" data-page="target"><span class="nav-icon"><i class="fa-solid fa-bullseye"></i></span><span class="nav-copy"><b>Target Harian</b><small>Atur pencapaian</small></span></button>
+        <button class="nav-item" data-page="target"><span class="nav-icon"><i class="fa-solid fa-bullseye"></i></span><span class="nav-copy"><b>Target Hari Ini</b><small>Kejar target & tunggakan</small></span></button>
+        <button class="nav-item" data-page="history"><span class="nav-icon"><i class="fa-solid fa-calendar-days"></i></span><span class="nav-copy"><b>Histori Harian</b><small>Ringkasan per tanggal</small></span></button>
         <button class="nav-item" data-page="reports"><span class="nav-icon"><i class="fa-solid fa-chart-column"></i></span><span class="nav-copy"><b>Laporan</b><small>Performa mingguan</small></span></button>
         <button class="nav-item" data-page="settings"><span class="nav-icon"><i class="fa-solid fa-sliders"></i></span><span class="nav-copy"><b>Pengaturan</b><small>Profil & preferensi</small></span></button>
       </nav>
@@ -410,7 +501,7 @@
           <div class="stat-grid" id="dashboardStats"></div>
           <div class="dashboard-grid">
             <article class="glass-card chart-card"><div class="card-heading"><div><h3>Tren pendapatan 7 hari</h3><p>Nilai bersih setelah pengeluaran per hari.</p></div><span class="trend up" id="weeklyTrend"><i class="fa-solid fa-arrow-trend-up"></i> Naik</span></div><div class="chart-wrap" id="weeklyChart"></div><div class="chart-summary" id="chartSummary"></div></article>
-            <article class="glass-card goal-card"><div class="card-heading"><div><h3>Target pendapatan hari ini</h3><p>Biaya + keuntungan + kekurangan target sebelumnya.</p></div><button class="micro-action" data-page-jump="target">Atur</button></div><div class="goal-ring-wrap"><div class="goal-ring" id="goalRing" style="--progress:0"></div><div class="goal-ring-copy"><b id="goalPercent">0%</b><span>Target pendapatan</span></div></div><div class="goal-meta" id="goalMeta"></div></article>
+            <article class="glass-card goal-card"><div class="card-heading"><div><h3>Target hari ini + tunggakan</h3><p>Pendapatan perlu menutup biaya, target hari ini, dan sisa target sebelumnya.</p></div><button class="micro-action" data-page-jump="target">Lihat</button></div><div class="goal-ring-wrap"><div class="goal-ring" id="goalRing" style="--progress:0"></div><div class="goal-ring-copy"><b id="goalPercent">0%</b><span>Target bersih</span></div></div><div class="goal-meta" id="goalMeta"></div></article>
           </div>
           <div class="bottom-grid">
             <article class="glass-card"><div class="card-heading"><div><h3>Aktivitas terbaru</h3><p>Transaksi yang dicatat untuk hari ini.</p></div><button class="micro-action" data-page-jump="transactions">Lihat semua</button></div><div class="transaction-list" id="recentTransactions"></div></article>
@@ -425,11 +516,26 @@
         </section>
 
         <section class="page" id="targetPage">
-          <div class="page-intro"><div><h2>Target yang menutup biaya dan menghasilkan keuntungan.</h2><p>Target pendapatan terbentuk otomatis dari pengeluaran hari ini, target keuntungan, dan kekurangan dari hari operasional sebelumnya.</p></div><button class="primary-button" data-open-modal="target"><i class="fa-solid fa-pen"></i> Atur Keuntungan</button></div>
-          <div class="target-layout">
-            <article class="glass-card target-hero"><h3 id="targetHeroTitle">Target hari ini sedang berjalan.</h3><p id="targetHeroText">Pendapatan harus menutup biaya hari ini sebelum mencapai target keuntungan.</p><div class="target-progress"><span id="targetProgressBar" style="width:0%"></span></div><div class="target-figure"><div><strong id="targetCurrentValue">Rp0</strong><span>pendapatan masuk</span></div><div class="divider"></div><div><strong id="targetGoalValue">Rp0</strong><span>target pendapatan</span></div><div class="divider"></div><div><strong id="targetTripCurrent">0/0</strong><span>perjalanan</span></div></div><div class="target-breakdown" id="targetBreakdown"></div></article>
-            <article class="glass-card"><div class="card-heading"><div><h3>Strategi hari ini</h3><p>Fokus yang membantu target lebih mudah dicapai.</p></div></div><div class="target-tips" id="targetTips"></div></article>
+          <div class="page-intro"><div><h2>Target yang harus dikejar hari ini.</h2><p>Satukan target laba hari ini dengan tunggakan target sebelumnya agar seluruh kewajiban dapat ditutup dari pendapatan hari ini.</p></div><div class="page-intro-actions"><button class="secondary-button" id="manageTargetDatesBtn"><i class="fa-solid fa-calendar-days"></i> Kelola Tanggal Lain</button><button class="primary-button" id="openTodayTargetBtn"><i class="fa-solid fa-pen"></i> Atur Target Hari Ini</button></div></div>
+          <div class="target-date-status" id="targetDateStatus"><i class="fa-solid fa-calendar-day"></i><span>Memuat target hari ini…</span></div>
+          <div class="target-chase-grid" aria-label="Ringkasan target hari ini">
+            <article class="target-chase-card"><span class="target-chase-label"><i class="fa-solid fa-bullseye"></i> Target laba hari ini</span><strong id="targetTodayBase">Rp0</strong><p id="targetTodayBaseHint">Belum ada target tersimpan.</p></article>
+            <article class="target-chase-card target-chase-card--carry"><span class="target-chase-label"><i class="fa-solid fa-clock-rotate-left"></i> Target sebelumnya belum tercapai</span><strong id="targetPreviousShortfall">Rp0</strong><p id="targetPreviousShortfallHint">Tidak ada tunggakan.</p></article>
+            <article class="target-chase-card target-chase-card--primary"><span class="target-chase-label"><i class="fa-solid fa-road"></i> Total pendapatan perlu dikejar</span><strong id="targetTodayRequirement">Rp0</strong><p id="targetRequirementCaption">Memuat kebutuhan pendapatan hari ini.</p></article>
+            <article class="target-chase-card"><span class="target-chase-label"><i class="fa-solid fa-flag-checkered"></i> Sisa yang harus dicapai</span><strong id="targetTodayRemaining">Rp0</strong><p id="targetRemainingCaption">Memuat progres hari ini.</p></article>
           </div>
+          <div class="target-layout">
+            <article class="glass-card target-hero"><h3 id="targetHeroTitle">Target hari ini sedang dimuat.</h3><p id="targetHeroText">Pendapatan hari ini digunakan untuk menutup pengeluaran, target laba hari ini, dan tunggakan target sebelumnya.</p><div class="target-progress"><span id="targetProgressBar" style="width:0%"></span></div><div class="target-figure"><div><strong id="targetCurrentValue">Rp0</strong><span id="targetCurrentLabel">pendapatan tercatat</span></div><div class="divider"></div><div><strong id="targetGoalValue">Rp0</strong><span id="targetGoalLabel">total harus dikejar</span></div><div class="divider"></div><div><strong id="targetTripCurrent">0/0</strong><span id="targetTripLabel">perjalanan</span></div></div><div class="target-breakdown" id="targetBreakdown"></div></article>
+            <article class="glass-card"><div class="card-heading"><div><h3>Strategi mengejar target</h3><p>Prioritaskan kebutuhan hari ini, lalu selesaikan tunggakan secara bertahap.</p></div></div><div class="target-tips" id="targetTips"></div></article>
+          </div>
+        </section>
+
+        <section class="page" id="historyPage">
+          <div class="page-intro"><div><h2>Histori harian.</h2><p>Setiap tanggal hadir sebagai ringkasan premium: pemasukan, pengeluaran, target, kekurangan masuk, dan hasil akhir.</p></div><button class="secondary-button" id="historyTodayBtn"><i class="fa-solid fa-calendar-day"></i> Lihat Hari Ini</button></div>
+          <p class="daily-history-hint"><i class="fa-solid fa-circle-info"></i><span>Target hanya muncul apabila memang disimpan pada tanggal tersebut. Gunakan tombol <b>Target</b> pada setiap card untuk membuka, mengisi, atau mengecek target hari itu tanpa memengaruhi tanggal lain.</span></p>
+          <div class="daily-history-overview" id="dailyHistoryOverview" aria-label="Ringkasan histori"></div>
+          <div class="daily-history-grid" id="dailyHistoryGrid" aria-live="polite"></div>
+          <article class="glass-card empty-state" id="dailyHistoryEmpty" hidden><i class="fa-regular fa-calendar-xmark"></i><b>Belum ada histori harian.</b><p>Catat transaksi atau simpan target pada tanggal tertentu untuk membangun histori.</p></article>
         </section>
 
         <section class="page" id="reportsPage">
@@ -454,7 +560,7 @@
   </div>
 
   <div class="modal-backdrop" id="targetModal" role="dialog" aria-modal="true" aria-labelledby="targetModalTitle">
-    <div class="modal"><div class="modal-head"><div><h3 id="targetModalTitle">Atur target keuntungan harian</h3><p>Target pendapatan otomatis menutup biaya operasional, target keuntungan, dan kekurangan hari operasional sebelumnya tanpa penghitungan ganda.</p></div><button class="modal-close" data-close-modal="target" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button></div><form id="targetForm" novalidate><div class="form-grid"><div class="form-field"><label for="targetProfitGoal">Target keuntungan bersih</label><input class="input currency-input" id="targetProfitGoal" type="text" inputmode="numeric" autocomplete="off" data-currency-input placeholder="Contoh: 250.000" required /></div><div class="form-field"><label for="targetTrips">Target perjalanan / order</label><input class="input" id="targetTrips" type="number" min="0" placeholder="Opsional" /></div><div class="form-notice full"><i class="fa-solid fa-calculator"></i><span>Rumus target: <b>pengeluaran hari ini + target keuntungan + kekurangan hari operasional sebelumnya</b>. Kekurangan dihitung ulang dari transaksi, sehingga tidak terduplikasi. Catat <b>Sewa Mobil</b>, bensin, tol, dan biaya lain sebagai pengeluaran agar target pendapatan dihitung otomatis.</span></div><div class="form-field full"><label for="targetMessage">Catatan target <span style="color:#777269;font-weight:400">(opsional)</span></label><input class="input" id="targetMessage" placeholder="Contoh: Fokus jam makan siang dan sore." /></div></div><div class="modal-actions"><button class="secondary-button" type="button" data-close-modal="target">Batal</button><button class="primary-button" type="submit"><i class="fa-solid fa-bullseye"></i> Simpan Target</button></div></form></div>
+    <div class="modal"><div class="modal-head"><div><h3 id="targetModalTitle">Atur target per tanggal</h3><p>Target disimpan khusus untuk tanggal yang dipilih. Target hari ini dapat dikejar bersama tunggakan sebelumnya, tanpa mengubah hasil tanggal lain.</p></div><button class="modal-close" data-close-modal="target" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button></div><form id="targetForm" novalidate><div class="form-grid"><div class="form-field full"><label for="targetFormDate">Tanggal target</label><input class="input" id="targetFormDate" type="date" required /><span class="target-form-status" id="targetFormStatus"></span></div><div class="form-field"><label for="targetProfitGoal">Target keuntungan bersih</label><input class="input currency-input" id="targetProfitGoal" type="text" inputmode="numeric" autocomplete="off" data-currency-input placeholder="Boleh dikosongkan" /></div><div class="form-field"><label for="targetTrips">Target perjalanan / order</label><input class="input" id="targetTrips" type="number" min="0" placeholder="Boleh dikosongkan" /></div><div class="form-notice full"><i class="fa-solid fa-calendar-check"></i><span>Pilih tanggal terlebih dahulu. Bila tanggal tersebut belum memiliki target, form akan kosong. Anda dapat menyimpan target baru atau membiarkannya tanpa target.</span></div><div class="form-field full"><label for="targetMessage">Catatan target <span style="color:#777269;font-weight:400">(opsional)</span></label><input class="input" id="targetMessage" placeholder="Contoh: Fokus jam makan siang dan sore." /></div></div><div class="modal-actions"><button class="secondary-button" type="button" id="clearTargetDateBtn" hidden><i class="fa-solid fa-eraser"></i> Kosongkan Target</button><button class="secondary-button" type="button" data-close-modal="target">Batal</button><button class="primary-button" type="submit"><i class="fa-solid fa-bullseye"></i> Simpan Target Tanggal Ini</button></div></form></div>
   </div>
 
   <div class="modal-backdrop confirmation-backdrop" id="confirmationModal" role="alertdialog" aria-modal="true" aria-labelledby="confirmationTitle" aria-describedby="confirmationMessage">
@@ -476,12 +582,15 @@
       'use strict';
       const STORAGE_KEY = 'ridelog-driver-dashboard-v2';
       const LEGACY_STORAGE_KEY = 'ridelog-driver-dashboard-v1';
+      // Versi ledger menjaga migrasi target per tanggal tetap deterministik.
+      const TARGET_LEDGER_SCHEMA_VERSION = 5;
       const INCOME_CATEGORIES = ['GoCar', 'GrabCar', 'Maxim', 'inDrive', 'GoRide', 'GrabBike', 'ShopeeFood', 'GoFood', 'GrabFood', 'Bonus / Insentif', 'Pendapatan Lain'];
       const EXPENSE_CATEGORIES = ['Sewa Mobil', 'Bensin', 'Tol', 'Parkir', 'Makan & Minum', 'Servis Kendaraan', 'Pulsa / Data', 'Cuci Kendaraan', 'Biaya Lain'];
       const PAGE_META = {
         dashboard: { eyebrow: 'Control center', title: () => `Selamat menjalani hari, ${state.profile.name.split(' ')[0] || 'Driver'}.` },
         transactions: { eyebrow: 'Financial ledger', title: () => 'Catatan arus kas harian.' },
-        target: { eyebrow: 'Performance target', title: () => 'Target kecil, progres nyata.' },
+        target: { eyebrow: 'Today chase plan', title: () => 'Kejar target hari ini sampai tuntas.' },
+        history: { eyebrow: 'Daily ledger', title: () => 'Lihat arus kas dan target per tanggal.' },
         reports: { eyebrow: 'Performance report', title: () => 'Lihat pola, tingkatkan hasil.' },
         settings: { eyebrow: 'Personal settings', title: () => 'Atur workspace-mu.' }
       };
@@ -500,6 +609,11 @@
         return digits ? Math.max(0, Number(digits)) : 0;
       };
       const currency = (value) => new Intl.NumberFormat('id-ID', { style:'currency', currency:'IDR', maximumFractionDigits:0 }).format(number(value));
+      const signedCurrency = (value) => {
+        const amount = Number(value) || 0;
+        const formatted = new Intl.NumberFormat('id-ID', { style:'currency', currency:'IDR', maximumFractionDigits:0 }).format(Math.abs(amount));
+        return amount < 0 ? `− ${formatted}` : amount > 0 ? `+ ${formatted}` : formatted;
+      };
       const shortCurrency = (value) => { const v = number(value); if (v >= 1000000) return `Rp${(v / 1000000).toFixed(v % 1000000 ? 1 : 0)} jt`; if (v >= 1000) return `Rp${Math.round(v / 1000)} rb`; return currency(v); };
       const formatRupiahInput = (value) => {
         const digits = String(value ?? '').replace(/\D/g, '').replace(/^0+(?=\d)/, '');
@@ -534,27 +648,80 @@
       function emptyState() {
         return {
           profile: { name:'', vehicle:'', plate:'' },
-          target: { profitGoal:0, trips:0, message:'', startDate:null, history:{} },
+          target: { profitGoal:0, trips:0, message:'', startDate:null, history:{}, ledgerVersion:TARGET_LEDGER_SCHEMA_VERSION },
           preferences: { targetNotification:true, expenseReminder:true, dailySummary:true },
           transactions: []
         };
       }
-      function normalizeTarget(rawTarget = {}) {
-        const profitGoal = Math.max(0, number(rawTarget.profitGoal ?? rawTarget.amount));
-        const trips = Math.max(0, number(rawTarget.trips));
-        const message = typeof rawTarget.message === 'string' ? rawTarget.message : '';
-        const startDate = validISODate(rawTarget.startDate) ? rawTarget.startDate : null;
+      function normalizeTarget(rawTarget = {}, transactions = []) {
         const rawHistory = rawTarget.history && typeof rawTarget.history === 'object' ? rawTarget.history : {};
         const history = Object.entries(rawHistory).reduce((acc,[date,item]) => {
           if (!validISODate(date) || !item || typeof item !== 'object') return acc;
           acc[date] = {
             profitGoal: Math.max(0, number(item.profitGoal ?? item.amount)),
             trips: Math.max(0, number(item.trips)),
-            message: typeof item.message === 'string' ? item.message : ''
+            message: typeof item.message === 'string' ? item.message : '',
+            savedAt: typeof item.savedAt === 'string' ? item.savedAt : ''
           };
           return acc;
         }, {});
-        return { profitGoal, trips, message, startDate, history };
+
+        const directProfitGoal = Math.max(0, number(rawTarget.profitGoal ?? rawTarget.amount));
+        const directTrips = Math.max(0, number(rawTarget.trips));
+        const directMessage = typeof rawTarget.message === 'string' ? rawTarget.message : '';
+
+        /*
+          Perbaikan satu kali untuk format ledger sebelumnya.
+          Versi lama dapat membuat satu snapshot target tambahan pada tanggal transaksi paling awal
+          ketika transaksi tersebut baru dicatat setelah target hari ini dibuat. Snapshot tambahan itu
+          identik dengan snapshot hari ini, tetapi membuat target hari ini ikut menghitung masa lalu.
+          Hanya pola yang sangat spesifik ini yang dikeluarkan dari timeline.
+        */
+        const storedLedgerVersion = Math.max(0, number(rawTarget.ledgerVersion));
+        const originalHistoryDates = Object.keys(history).sort();
+        const transactionDates = transactions.map(item => item.date).filter(validISODate).sort();
+        const sameTargetSnapshot = (left, right) => Number(left?.profitGoal || 0) === Number(right?.profitGoal || 0)
+          && Number(left?.trips || 0) === Number(right?.trips || 0)
+          && String(left?.message || '') === String(right?.message || '');
+        if (storedLedgerVersion < 4
+          && originalHistoryDates.length === 2
+          && transactionDates.length
+          && originalHistoryDates[0] === transactionDates[0]
+          && sameTargetSnapshot(history[originalHistoryDates[0]], history[originalHistoryDates[1]])) {
+          delete history[originalHistoryDates[0]];
+        }
+
+        let historyDates = Object.keys(history).sort();
+        const latestHistory = historyDates.length ? history[historyDates[historyDates.length - 1]] : {};
+        const profitGoal = directProfitGoal || Math.max(0, number(latestHistory.profitGoal));
+        const trips = directTrips || Math.max(0, number(latestHistory.trips));
+        const message = directMessage || (typeof latestHistory.message === 'string' ? latestHistory.message : '');
+        const configured = profitGoal > 0 || trips > 0;
+        const explicitStartDate = validISODate(rawTarget.startDate) ? rawTarget.startDate : null;
+
+        /*
+          Aturan integritas snapshot:
+          - Target hanya berlaku mulai tanggal target itu disimpan.
+          - Transaksi yang baru dimasukkan untuk tanggal lampau TIDAK boleh membuat target
+            hari ini disalin mundur ke tanggal tersebut.
+          - Untuk data lama tanpa history, gunakan startDate asli. Jika benar-benar tidak ada,
+            mulai hari ini demi mencegah target terbaru mengubah histori secara diam-diam.
+        */
+        if (configured && !historyDates.length) {
+          const effectiveStart = explicitStartDate || todayISO();
+          history[effectiveStart] = { profitGoal, trips, message, savedAt:'' };
+        }
+
+        historyDates = Object.keys(history).sort();
+        const normalizedLatest = historyDates.length ? history[historyDates[historyDates.length - 1]] : {};
+        return {
+          profitGoal: directProfitGoal || Math.max(0, number(normalizedLatest.profitGoal)),
+          trips: directTrips || Math.max(0, number(normalizedLatest.trips)),
+          message: directMessage || (typeof normalizedLatest.message === 'string' ? normalizedLatest.message : ''),
+          startDate: historyDates[0] || explicitStartDate || null,
+          history,
+          ledgerVersion: TARGET_LEDGER_SCHEMA_VERSION
+        };
       }
       function normalizeState(rawState) {
         const base = emptyState();
@@ -572,7 +739,7 @@
         })) : [];
         return {
           profile: { name:typeof profile.name === 'string' ? profile.name : '', vehicle:typeof profile.vehicle === 'string' ? profile.vehicle : '', plate:typeof profile.plate === 'string' ? profile.plate : '' },
-          target: normalizeTarget(source.target),
+          target: normalizeTarget(source.target, transactions),
           preferences: { ...base.preferences, ...(source.preferences && typeof source.preferences === 'object' ? source.preferences : {}) },
           transactions
         };
@@ -585,15 +752,53 @@
         migrated.transactions = migrated.transactions.filter(item => !String(item.id).startsWith('seed-'));
         if (isLegacyDemoProfile(migrated.profile)) migrated.profile = { name:'', vehicle:'', plate:'' };
         if (isLegacyDemoTarget(migrated.target)) migrated.target = emptyState().target;
+        migrated.target = normalizeTarget(migrated.target, migrated.transactions);
         return migrated;
+      }
+      function hasProfileData(profile = {}) { return Boolean(profile.name || profile.vehicle || profile.plate); }
+      function transactionFingerprint(item = {}) {
+        return [item.type, item.date, item.time, number(item.amount), item.category, item.description, item.note].join('|');
+      }
+      // Jika browser masih mempunyai data aplikasi versi lama, tetapi versi baru sudah pernah
+      // membuat state kosong, target dan transaksi nyata tetap diambil kembali secara aman.
+      function mergeLegacyIntoCurrent(currentState, legacyState) {
+        const current = normalizeState(currentState);
+        const legacy = migrateLegacyState(legacyState);
+        let changed = false;
+        if (!hasConfiguredTarget(current.target) && hasConfiguredTarget(legacy.target)) {
+          current.target = legacy.target;
+          changed = true;
+        }
+        if (!hasProfileData(current.profile) && hasProfileData(legacy.profile)) {
+          current.profile = legacy.profile;
+          changed = true;
+        }
+        const known = new Set(current.transactions.map(transactionFingerprint));
+        legacy.transactions.forEach(item => {
+          const fingerprint = transactionFingerprint(item);
+          if (!known.has(fingerprint)) {
+            current.transactions.push(item);
+            known.add(fingerprint);
+            changed = true;
+          }
+        });
+        if (changed) current.target = normalizeTarget(current.target, current.transactions);
+        return { state:current, changed };
       }
       function loadState() {
         try {
-          const current = localStorage.getItem(STORAGE_KEY);
-          if (current) return normalizeState(JSON.parse(current));
-          const legacy = localStorage.getItem(LEGACY_STORAGE_KEY);
+          const currentRaw = localStorage.getItem(STORAGE_KEY);
+          const legacyRaw = localStorage.getItem(LEGACY_STORAGE_KEY);
+          const current = currentRaw ? normalizeState(JSON.parse(currentRaw)) : null;
+          const legacy = legacyRaw ? JSON.parse(legacyRaw) : null;
+          if (current) {
+            const merged = legacy ? mergeLegacyIntoCurrent(current, legacy) : { state:current, changed:false };
+            // Simpan hasil normalisasi/history yang diperbaiki agar target tetap aktif pada hari berikutnya.
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(merged.state));
+            return merged.state;
+          }
           if (legacy) {
-            const migrated = migrateLegacyState(JSON.parse(legacy));
+            const migrated = migrateLegacyState(legacy);
             localStorage.setItem(STORAGE_KEY, JSON.stringify(migrated));
             return migrated;
           }
@@ -604,6 +809,8 @@
       }
       let state = loadState();
       let activeFilter = 'all';
+      // Date selected on Target Harian. It changes only the view/form, never another day’s snapshot.
+      let selectedTargetDate = todayISO();
       let toastTimer;
       let confirmationResolver = null;
       let confirmationOrigin = null;
@@ -626,16 +833,36 @@
       function getTransactionsByDate(date) { return state.transactions.filter(t => t.date === date); }
       function calculate(date = todayISO()) { const entries = getTransactionsByDate(date); const income = entries.filter(t => t.type === 'income').reduce((sum,t) => sum + number(t.amount), 0); const expense = entries.filter(t => t.type === 'expense').reduce((sum,t) => sum + number(t.amount), 0); const trips = entries.filter(t => t.type === 'income' && !['Bonus / Insentif','Pendapatan Lain'].includes(t.category)).length; return { income, expense, net: income-expense, trips, entries }; }
       function targetConfigForDate(date) {
-        const history = state.target.history || {};
-        const applicableDate = Object.keys(history).filter(key => key <= date).sort().pop();
-        const config = applicableDate ? history[applicableDate] : state.target;
-        return { profitGoal:number(config.profitGoal ?? state.target.profitGoal) || 0, trips:number(config.trips ?? state.target.trips) || 0, message:typeof config.message === 'string' ? config.message : (state.target.message || '') };
+        const history = state.target.history && typeof state.target.history === 'object' ? state.target.history : {};
+        const snapshot = validISODate(date) ? history[date] : null;
+        /*
+          Target bersifat snapshot TEPAT per tanggal.
+          Tidak ada pewarisan target dari hari sebelumnya. Dengan begitu transaksi yang
+          baru dimasukkan untuk kemarin tidak akan memakai target hari ini.
+        */
+        if (snapshot && typeof snapshot === 'object') {
+          return {
+            profitGoal: number(snapshot.profitGoal),
+            trips: number(snapshot.trips),
+            message: typeof snapshot.message === 'string' ? snapshot.message : '',
+            effectiveDate: date,
+            exists: true,
+            savedAt: typeof snapshot.savedAt === 'string' ? snapshot.savedAt : ''
+          };
+        }
+        return { profitGoal:0, trips:0, message:'', effectiveDate:null, exists:false, savedAt:'' };
       }
-      // Rollover dihitung dari sumber data asli (target + transaksi), tidak pernah disimpan sebagai saldo terpisah.
-      // Dengan cara ini kekurangan tidak bisa terhitung dua kali; perubahan/hapus transaksi lama akan memperbarui target berikutnya otomatis.
+      // Ledger target bersih (akumulatif):
+      // hasil hari = pendapatan - pengeluaran - target yang tersimpan tepat pada tanggal tersebut - kekurangan sebelumnya.
+      // Saldo negatif dibawa sebagai kekurangan hari operasional berikutnya.
+      // Hari dengan transaksi tetap tercatat sekalipun target belum dibuat, agar biaya masa lalu tidak hilang.
       function buildCarryoverLedger(beforeDate) {
-        const start = state.target.startDate;
+        const history = state.target.history && typeof state.target.history === 'object' ? state.target.history : {};
+        const snapshotDates = Object.keys(history).filter(validISODate);
+        const transactionDates = state.transactions.map(item => item.date).filter(validISODate);
+        const start = [...snapshotDates, ...transactionDates].sort()[0] || null;
         if (!validISODate(start) || start >= beforeDate) return [];
+
         const rows = [];
         let carryover = 0;
         let cursor = start;
@@ -643,12 +870,27 @@
         while (cursor <= end) {
           const day = calculate(cursor);
           const config = targetConfigForDate(cursor);
-          // Hari tanpa transaksi dianggap hari tidak beroperasi, sehingga target tidak bertambah dan rollover tetap dibawa utuh.
-          if (day.entries.length && hasConfiguredTarget(config)) {
-            const baseTarget = day.expense + config.profitGoal;
-            const requiredRevenue = baseTarget + carryover;
-            const shortfall = Math.max(requiredRevenue - day.income, 0);
-            rows.push({ date:cursor, income:day.income, expense:day.expense, profitGoal:config.profitGoal, incomingCarryover:carryover, baseTarget, requiredRevenue, shortfall });
+          // Hari menjadi operasional bila ada transaksi ATAU target memang disimpan pada tanggal itu.
+          // Hari tanpa transaksi dan tanpa target tidak menambah kewajiban apa pun.
+          if (day.entries.length || hasConfiguredTarget(config)) {
+            const appliedTarget = hasConfiguredTarget(config) ? config.profitGoal : 0;
+            const netAfterExpense = day.income - day.expense;
+            const afterDailyTarget = netAfterExpense - appliedTarget;
+            const finalBalance = afterDailyTarget - carryover;
+            const shortfall = Math.max(-finalBalance, 0);
+            rows.push({
+              date: cursor,
+              income: day.income,
+              expense: day.expense,
+              profitGoal: appliedTarget,
+              targetEffectiveDate: hasConfiguredTarget(config) ? config.effectiveDate : null,
+              incomingCarryover: carryover,
+              netAfterExpense,
+              dailyObligation: carryover + day.expense + appliedTarget,
+              afterDailyTarget,
+              finalBalance,
+              shortfall
+            });
             carryover = shortfall;
           }
           cursor = shiftISO(cursor, 1);
@@ -662,15 +904,41 @@
       function targetPlan(date = todayISO()) {
         const day = calculate(date);
         const config = targetConfigForDate(date);
-        const configured = hasConfiguredTarget(config);
-        const previousLedger = configured ? buildCarryoverLedger(date) : [];
-        const carryover = previousLedger.length ? previousLedger[previousLedger.length - 1].shortfall : 0;
-        const baseTarget = configured ? day.expense + config.profitGoal : 0;
-        const requiredRevenue = configured ? baseTarget + carryover : 0;
-        const remaining = configured ? Math.max(requiredRevenue - day.income, 0) : 0;
-        const progress = requiredRevenue ? Math.max(0, Math.round((day.income / requiredRevenue) * 100)) : 0;
-        const achieved = configured && day.income >= requiredRevenue && (!config.trips || day.trips >= config.trips);
-        return { ...day, profitGoal:config.profitGoal, tripsGoal:config.trips, message:config.message, carryover, baseTarget, requiredRevenue, remaining, progress, configured, achieved, previousOperationalDate:previousLedger.length ? previousLedger[previousLedger.length - 1].date : null };
+        const previousLedger = buildCarryoverLedger(date);
+        const previousRow = previousLedger.length ? previousLedger[previousLedger.length - 1] : null;
+        const carryover = previousRow ? previousRow.shortfall : 0;
+        const baseConfigured = hasConfiguredTarget(config);
+        // Kekurangan masa lalu tetap terlihat dan harus bisa ditutup, meski target hari ini belum diatur.
+        const configured = baseConfigured || carryover > 0;
+        const appliedTarget = baseConfigured ? config.profitGoal : 0;
+        const netAfterExpense = day.income - day.expense;
+        const targetNet = configured ? appliedTarget + carryover : 0;
+        const afterDailyTarget = netAfterExpense - appliedTarget;
+        const finalBalance = configured ? afterDailyTarget - carryover : netAfterExpense;
+        const remaining = configured ? Math.max(-finalBalance, 0) : 0;
+        const minimumIncome = configured ? day.expense + appliedTarget + carryover : day.expense;
+        const progress = targetNet > 0 ? Math.max(0, Math.round((Math.max(netAfterExpense, 0) / targetNet) * 100)) : 0;
+        const achieved = configured && finalBalance >= 0 && (!config.trips || day.trips >= config.trips);
+        return {
+          ...day,
+          profitGoal: appliedTarget,
+          tripsGoal:baseConfigured ? config.trips : 0,
+          message:baseConfigured ? config.message : '',
+          targetEffectiveDate:baseConfigured ? config.effectiveDate : null,
+          carryover,
+          netAfterExpense,
+          targetNet,
+          afterDailyTarget,
+          finalBalance,
+          remaining,
+          minimumIncome,
+          progress,
+          configured,
+          baseConfigured,
+          achieved,
+          previousOperationalDate:previousRow ? previousRow.date : null,
+          carryoverLedger:previousLedger
+        };
       }
       function categoryIcon(category, type) { const icons = { GoCar:'fa-car-side', GrabCar:'fa-car-side', inDrive:'fa-car-side', GoRide:'fa-motorcycle', GrabBike:'fa-motorcycle', Maxim:'fa-car-side', GoFood:'fa-bag-shopping', GrabFood:'fa-bag-shopping', ShopeeFood:'fa-bag-shopping', 'Bonus / Insentif':'fa-gift', 'Sewa Mobil':'fa-car-rear', Bensin:'fa-gas-pump', Tol:'fa-road', Parkir:'fa-square-parking', 'Makan & Minum':'fa-utensils', 'Servis Kendaraan':'fa-screwdriver-wrench', 'Pulsa / Data':'fa-signal', 'Cuci Kendaraan':'fa-soap' }; return icons[category] || (type === 'income' ? 'fa-arrow-trend-up' : 'fa-wallet'); }
       function hideToast() { clearTimeout(toastTimer); $('#toast').classList.remove('show'); }
@@ -741,9 +1009,9 @@
         const change = yesterday.net > 0 ? Math.round(((today.net - yesterday.net) / yesterday.net) * 100) : 0;
         const stats = [
           { label:'Pendapatan hari ini', value:currency(today.income), sub:`${today.trips} perjalanan tercatat`, icon:'fa-wallet', trend:today.income ? `+${Math.max(0,change)}% vs kemarin` : 'Mulai catat order', tone: change >= 0 ? 'up' : 'down', trendIcon:change >= 0 ? 'fa-arrow-trend-up' : 'fa-arrow-trend-down' },
-          { label:'Pengeluaran hari ini', value:currency(today.expense), sub:today.expense ? 'Biaya menjadi komponen target' : 'Catat sewa, bensin, tol, dan biaya lain', icon:'fa-gas-pump', trend:today.expense ? `${Math.round((today.expense / Math.max(today.income,1))*100)}% dari pendapatan` : 'Belum ada biaya dicatat', tone:'neutral', trendIcon:'fa-scale-balanced' },
-          { label:'Keuntungan bersih', value:currency(today.net), sub:target.configured ? `Target laba ${currency(target.profitGoal)}` : 'Atur target keuntungan harian', icon:'fa-coins', trend:target.configured ? (today.net >= target.profitGoal ? 'Laba target tercapai' : `Kurang ${currency(Math.max(target.profitGoal-today.net,0))}`) : 'Belum ada target laba', tone:target.configured && today.net >= target.profitGoal ? 'up' : 'neutral', trendIcon:target.configured && today.net >= target.profitGoal ? 'fa-circle-check' : 'fa-coins' },
-          { label:'Progres target', value:target.configured ? `${Math.min(target.progress,999)}%` : '—', sub:target.configured ? `${currency(target.remaining)} sisa pendapatan` : 'Atur target untuk mulai', icon:'fa-bullseye', trend:target.configured ? (target.achieved ? 'Target tercapai' : `${Math.max(0,target.tripsGoal-today.trips)} order lagi`) : 'Target belum diatur', tone:target.configured && target.achieved ? 'up' : 'neutral', trendIcon:target.configured && target.achieved ? 'fa-trophy' : 'fa-flag-checkered' }
+          { label:'Pengeluaran hari ini', value:currency(today.expense), sub:today.expense ? 'Dikurangkan dari pendapatan' : 'Catat sewa, bensin, tol, dan biaya lain', icon:'fa-gas-pump', trend:today.expense ? `${Math.round((today.expense / Math.max(today.income,1))*100)}% dari pendapatan` : 'Belum ada biaya dicatat', tone:'neutral', trendIcon:'fa-scale-balanced' },
+          { label:'Sisa setelah biaya', value:signedCurrency(target.netAfterExpense), sub:'Pendapatan − pengeluaran', icon:'fa-coins', trend:target.netAfterExpense >= 0 ? 'Arus kas operasional positif' : `Defisit ${currency(Math.abs(target.netAfterExpense))}`, tone:target.netAfterExpense >= 0 ? 'up' : 'down', trendIcon:target.netAfterExpense >= 0 ? 'fa-circle-check' : 'fa-arrow-trend-down' },
+          { label:'Hasil setelah target', value:target.configured ? signedCurrency(target.finalBalance) : '—', sub:target.configured ? 'Sisa − target − kekurangan kemarin' : 'Atur target untuk mulai', icon:'fa-bullseye', trend:target.configured ? (target.achieved ? 'Target bersih tercapai' : `Kurang ${currency(target.remaining)}`) : 'Target belum diatur', tone:target.configured && target.achieved ? 'up' : (target.configured ? 'down' : 'neutral'), trendIcon:target.configured && target.achieved ? 'fa-trophy' : 'fa-flag-checkered' }
         ];
         $('#dashboardStats').innerHTML = stats.map(s => `<article class="glass-card stat-card"><div class="stat-top"><div><span class="stat-label">${s.label}</span><div class="stat-value">${s.value}</div><div class="stat-sub">${s.sub}</div></div><span class="stat-icon"><i class="fa-solid ${s.icon}"></i></span></div><span class="trend ${s.tone}"><i class="fa-solid ${s.trendIcon}"></i>${s.trend}</span></article>`).join('');
 
@@ -758,7 +1026,7 @@
         $('#goalRing').style.setProperty('--progress', target.configured ? Math.min(target.progress,100) : 0);
         $('#goalPercent').textContent = target.configured ? `${Math.min(target.progress,999)}%` : '—';
         $('#goalMeta').innerHTML = target.configured
-          ? `<div class="mini"><small>Pendapatan masuk</small><b>${currency(today.income)}</b></div><div class="mini"><small>Sisa target</small><b>${currency(target.remaining)}</b></div><div class="mini"><small>Biaya hari ini</small><b>${currency(today.expense)}</b></div><div class="mini"><small>Kekurangan sebelumnya</small><b>${currency(target.carryover)}</b></div>`
+          ? `<div class="mini"><small>Sisa setelah biaya</small><b>${signedCurrency(target.netAfterExpense)}</b></div><div class="mini"><small>Target + kekurangan</small><b>${currency(target.targetNet)}</b></div><div class="mini"><small>Hasil setelah target</small><b>${signedCurrency(target.finalBalance)}</b></div><div class="mini"><small>Kekurangan sebelumnya</small><b>${currency(target.carryover)}</b></div>`
           : `<div class="mini" style="grid-column:1/-1"><small>Target belum diatur</small><b>Atur target keuntungan</b></div>`;
         renderRecent(); renderInsights();
       }
@@ -767,63 +1035,214 @@
         const target = targetPlan();
         const items = [];
         if (!target.configured) {
-          items.push({icon:'fa-bullseye', title:'Atur target keuntungan', text:'Masukkan target keuntungan harian agar sistem menghitung target pendapatan minimal dari biaya operasional dan laba yang ingin dicapai.'});
+          items.push({icon:'fa-bullseye', title:'Atur target keuntungan', text:'Masukkan target keuntungan harian. Sistem akan menghitung hasil bersih: pendapatan dikurangi pengeluaran, target keuntungan, lalu kekurangan sebelumnya.'});
           items.push({icon:'fa-hard-drive', title:'Pencatatan tersimpan otomatis', text:'Setiap transaksi, profil, dan target akan tersimpan lokal pada browser/perangkat ini.'});
         } else if (!target.entries.length) {
-          items.push({icon:'fa-pen-to-square', title:'Catat biaya awal hari ini', text:`Masukkan sewa mobil, bensin, tol, atau biaya lain. Sistem lalu menetapkan target pendapatan minimal di atas target laba ${currency(target.profitGoal)}.`});
+          items.push({icon:'fa-pen-to-square', title:'Catat biaya awal hari ini', text:`Masukkan sewa mobil, bensin, tol, atau biaya lain. Setelah itu sistem menghitung sisa bersih sebelum target keuntungan ${currency(target.profitGoal)}.`});
           items.push({icon:'fa-bullseye', title:'Target siap dihitung', text:`Target keuntungan ${currency(target.profitGoal)}${target.tripsGoal ? ` dan ${target.tripsGoal} order` : ''} sedang menunggu pencatatan aktivitas hari ini.`});
         } else {
-          items.push({icon:target.achieved ? 'fa-trophy':'fa-bullseye', title:target.achieved ? 'Target pendapatan tercapai' : `Target ${Math.max(0,target.progress)}% tercapai`, text:target.achieved ? `Biaya hari ini sudah tertutup dan target laba ${currency(target.profitGoal)} sudah tercapai.` : `Masih perlu ${currency(target.remaining)}. Sisa yang belum tercapai akan otomatis terbawa ke target pada hari operasional berikutnya.`});
-          items.push({icon:'fa-car-rear', title:target.carryover ? 'Ada kekurangan target sebelumnya' : 'Tidak ada beban target sebelumnya', text:target.carryover ? `${currency(target.carryover)} ditambahkan ke target pendapatan hari ini.` : 'Target hari ini dimulai dari biaya operasional dan target keuntungan yang baru.'});
+          items.push({icon:target.achieved ? 'fa-trophy':'fa-bullseye', title:target.achieved ? 'Target bersih tercapai' : `Target ${Math.max(0,target.progress)}% tercapai`, text:target.achieved ? `Setelah pengeluaran, target laba ${currency(target.profitGoal)} dan kekurangan sebelumnya sudah tertutup.` : `Masih kurang ${currency(target.remaining)} setelah pendapatan dikurangi pengeluaran, target, dan kekurangan sebelumnya. Nilai ini otomatis terbawa ke hari operasional berikutnya.`});
+          items.push({icon:'fa-car-rear', title:target.carryover ? 'Ada kekurangan target sebelumnya' : 'Tidak ada beban target sebelumnya', text:target.carryover ? `${currency(target.carryover)} adalah akumulasi dari ${target.previousOperationalDate ? dateText(target.previousOperationalDate) : 'hari operasional sebelumnya'} dan sudah dikurangkan dari sisa bersih hari ini.` : 'Target hari ini dimulai dari sisa setelah biaya, lalu dikurangi target keuntungan.'});
           if (target.tripsGoal) items.push({icon:'fa-route', title:`${target.trips} perjalanan sudah dicatat`, text:target.trips >= target.tripsGoal ? 'Target jumlah order telah terpenuhi.' : `Perlu sekitar ${Math.max(target.tripsGoal-target.trips,0)} order lagi untuk target perjalanan.`});
         }
         $('#insightList').innerHTML = items.slice(0,3).map(i=>`<div class="insight"><span class="insight-icon"><i class="fa-solid ${i.icon}"></i></span><div><b>${i.title}</b><p>${i.text}</p></div></div>`).join('');
       }
       function renderTransactions() { const dateFilter=$('#transactionDateFilter').value; const entries=[...state.transactions].filter(t => (activeFilter==='all'||t.type===activeFilter) && (!dateFilter || t.date===dateFilter)).sort((a,b)=>`${b.date} ${b.time||''}`.localeCompare(`${a.date} ${a.time||''}`)); const tbody=$('#transactionsTable'); const empty=$('#transactionsEmpty'); tbody.innerHTML=entries.map(t=>`<tr><td><b style="display:block;color:#e5ddca;font-size:.71rem">${dateText(t.date)}</b><span style="display:block;margin-top:.2rem;color:#777269;font-size:.61rem">${t.time||'—'}</span></td><td><span class="type-pill ${t.type}"><i class="fa-solid ${t.type==='income'?'fa-arrow-trend-up':'fa-arrow-trend-down'}"></i>${t.type==='income'?'Pendapatan':'Pengeluaran'}</span></td><td><b style="font-size:.72rem">${escapeHtml(t.description)}</b>${t.note ? `<span style="display:block;margin-top:.2rem;color:#777269;font-size:.61rem">${escapeHtml(t.note)}</span>`:''}</td><td>${escapeHtml(t.category)}</td><td style="text-align:right"><b class="${t.type==='income'?'income-value':'expense-value'}">${t.type==='income'?'+':'−'} ${currency(t.amount)}</b></td><td><button class="table-action" data-delete-transaction="${t.id}" title="Hapus transaksi" aria-label="Hapus transaksi"><i class="fa-solid fa-trash-can"></i></button></td></tr>`).join(''); empty.hidden=entries.length>0; $('#transactionCount').textContent=state.transactions.length; }
       function renderTarget() {
-        const target = targetPlan();
-        if (!target.configured) {
-          $('#targetProgressBar').style.width = '0%';
-          $('#targetCurrentValue').textContent = currency(target.income);
-          $('#targetGoalValue').textContent = '—';
-          $('#targetTripCurrent').textContent = `${target.trips}/—`;
-          $('#targetHeroTitle').textContent = 'Atur target keuntungan untuk mulai.';
-          $('#targetHeroText').textContent = 'Masukkan target keuntungan harian. Setelah itu, target pendapatan akan dihitung otomatis dari biaya hari ini, target keuntungan, dan kekurangan hari operasional sebelumnya.';
-          $('#targetBreakdown').innerHTML = `<div class="target-breakdown-item" style="grid-column:1/-1"><small>Status target</small><b>Belum diatur</b></div>`;
-          $('#targetTips').innerHTML = `<div class="tip"><i class="fa-solid fa-bullseye"></i><div><b>Mulai dengan target keuntungan</b><p>Tekan tombol “Atur Keuntungan”, lalu catat sewa mobil, bensin, tol, dan biaya operasional lainnya.</p></div></div><div class="tip"><i class="fa-solid fa-hard-drive"></i><div><b>Data tersimpan otomatis</b><p>Seluruh input disimpan di browser/perangkat ini menggunakan localStorage.</p></div></div>`;
-          return;
+        // Halaman ini selalu merupakan rencana kerja HARI INI.
+        // Tanggal lain dikelola dari modal target dan histori, sehingga target historis tidak pernah membingungkan target operasional hari ini.
+        const selectedDate = todayISO();
+        selectedTargetDate = selectedDate;
+        const target = targetPlan(selectedDate);
+        const selectedDateLabel = dateText(selectedDate, true);
+        const hasTodayTarget = target.baseConfigured;
+        const hasPreviousShortfall = target.carryover > 0;
+        const hasTargetObligation = hasTodayTarget || hasPreviousShortfall;
+        const operationalRequirement = hasTargetObligation ? target.minimumIncome : target.expense;
+        const remainingIncome = Math.max(operationalRequirement - target.income, 0);
+        const grossProgress = operationalRequirement > 0 ? Math.max(0, Math.min(100, Math.round((target.income / operationalRequirement) * 100))) : 0;
+        const previousDateText = target.previousOperationalDate ? dateText(target.previousOperationalDate) : 'hari operasional sebelumnya';
+
+        const status = $('#targetDateStatus');
+        if (status) {
+          status.innerHTML = hasTodayTarget
+            ? `<i class="fa-solid fa-calendar-check"></i><span><b>Target hari ini tersimpan untuk ${selectedDateLabel}.</b> Tambahkan tunggakan sebelumnya agar tahu total pendapatan yang harus dikejar.</span>`
+            : `<i class="fa-solid fa-calendar-plus"></i><span><b>Target laba hari ini belum diatur.</b>${hasPreviousShortfall ? ` Tunggakan ${currency(target.carryover)} dari ${previousDateText} tetap perlu ditutup hari ini.` : ' Atur target hari ini untuk menghitung kebutuhan pendapatan secara lengkap.'}</span>`;
         }
-        const pct = target.progress;
-        $('#targetProgressBar').style.width = `${Math.min(pct,100)}%`;
+
+        $('#targetTodayBase').textContent = hasTodayTarget ? currency(target.profitGoal) : 'Belum diatur';
+        $('#targetTodayBaseHint').textContent = hasTodayTarget ? `${target.tripsGoal ? `${target.tripsGoal} order ditargetkan. ` : ''}Target khusus ${dateText(selectedDate)}.` : 'Tidak memengaruhi target pada tanggal lain.';
+        $('#targetPreviousShortfall').textContent = currency(target.carryover);
+        $('#targetPreviousShortfallHint').textContent = hasPreviousShortfall ? `Sisa yang belum tertutup sampai ${previousDateText}.` : 'Tidak ada sisa target yang perlu dibawa.';
+        $('#targetTodayRequirement').textContent = hasTargetObligation ? currency(operationalRequirement) : (target.expense ? currency(target.expense) : '—');
+        $('#targetRequirementCaption').textContent = hasTargetObligation ? `Biaya ${currency(target.expense)} + target hari ini + tunggakan sebelumnya.` : target.expense ? 'Minimal untuk menutup biaya hari ini; target laba belum diatur.' : 'Atur target laba untuk menghitung total kebutuhan.';
+        $('#targetTodayRemaining').textContent = hasTargetObligation ? currency(remainingIncome) : (target.expense ? currency(remainingIncome) : '—');
+        $('#targetRemainingCaption').textContent = hasTargetObligation ? (remainingIncome ? 'Pendapatan tambahan yang masih perlu dicatat hari ini.' : 'Semua biaya, target, dan tunggakan sudah tertutup.') : target.expense ? 'Sisa untuk menutup biaya hari ini.' : 'Mulai dengan mengatur target atau mencatat transaksi.';
+
+        $('#targetProgressBar').style.width = `${grossProgress}%`;
         $('#targetCurrentValue').textContent = currency(target.income);
-        $('#targetGoalValue').textContent = currency(target.requiredRevenue);
+        $('#targetCurrentLabel').textContent = 'pendapatan tercatat';
+        $('#targetGoalValue').textContent = hasTargetObligation ? currency(operationalRequirement) : '—';
+        $('#targetGoalLabel').textContent = hasTargetObligation ? 'total harus dikejar' : 'atur target hari ini';
         $('#targetTripCurrent').textContent = target.tripsGoal ? `${target.trips}/${target.tripsGoal}` : `${target.trips} order`;
-        $('#targetHeroTitle').textContent = target.achieved ? 'Target pendapatan hari ini sudah tercapai.' : `Masih ${currency(target.remaining)} menuju target hari ini.`;
-        $('#targetHeroText').textContent = target.achieved ? `Pendapatan telah menutup biaya ${currency(target.expense)} dan memenuhi target keuntungan ${currency(target.profitGoal)}.` : `Target otomatis: biaya hari ini ${currency(target.expense)} + target keuntungan ${currency(target.profitGoal)}${target.carryover ? ` + kekurangan sebelumnya ${currency(target.carryover)}` : ''}. Sisa yang tidak tercapai akan dibawa ke hari operasional berikutnya dan dihitung ulang otomatis bila catatan lama diubah.`;
+        $('#targetTripLabel').textContent = target.tripsGoal ? 'perjalanan hari ini' : 'perjalanan tercatat';
+
+        if (!hasTargetObligation) {
+          $('#targetHeroTitle').textContent = target.expense ? `Biaya hari ini masih perlu ditutup ${currency(remainingIncome)}.` : 'Atur target laba agar arah narik hari ini lebih jelas.';
+          $('#targetHeroText').textContent = target.expense ? `Pengeluaran hari ini ${currency(target.expense)}. Belum ada target laba atau tunggakan sebelumnya, jadi aplikasi hanya menunjukkan biaya yang perlu ditutup. Simpan target hari ini agar kebutuhan pendapatan dihitung lengkap.` : 'Target hari ini belum disimpan dan belum ada tunggakan target sebelumnya. Tekan “Atur Target Hari Ini” untuk menentukan laba yang ingin dicapai.';
+        } else if (remainingIncome === 0 && target.achieved) {
+          $('#targetHeroTitle').textContent = `Seluruh target hari ini sudah tertutup: ${signedCurrency(target.finalBalance)}.`;
+          $('#targetHeroText').textContent = `Pendapatan ${currency(target.income)} sudah menutup pengeluaran ${currency(target.expense)}, target laba hari ini ${currency(target.profitGoal)}, dan tunggakan sebelumnya ${currency(target.carryover)}. Pendapatan berikutnya menjadi keuntungan tambahan.`;
+        } else {
+          const pendingTrips = Math.max(target.tripsGoal - target.trips, 0);
+          $('#targetHeroTitle').textContent = remainingIncome > 0
+            ? `Masih perlu narik ${currency(remainingIncome)} hari ini.`
+            : (pendingTrips ? `Nilai target sudah tertutup; masih perlu ${pendingTrips} order.` : 'Target hari ini sedang dievaluasi.');
+          $('#targetHeroText').textContent = `Total pendapatan yang perlu dikejar = biaya hari ini ${currency(target.expense)} + target laba hari ini ${currency(target.profitGoal)} + target sebelumnya yang belum tercapai ${currency(target.carryover)} = ${currency(operationalRequirement)}. Pendapatan yang sudah tercatat ${currency(target.income)}.`;
+        }
+
         $('#targetBreakdown').innerHTML = [
-          {label:'Biaya hari ini',value:currency(target.expense)},
-          {label:'Target keuntungan',value:currency(target.profitGoal)},
-          {label:'Kekurangan sebelumnya',value:currency(target.carryover)}
+          { label:'Pendapatan tercatat hari ini', value:currency(target.income) },
+          { label:'Pengeluaran hari ini', value:`− ${currency(target.expense)}` },
+          { label:'Target laba hari ini', value:hasTodayTarget ? `− ${currency(target.profitGoal)}` : 'Belum diatur' },
+          { label:hasPreviousShortfall ? `Tunggakan sebelumnya (${previousDateText})` : 'Target sebelumnya belum tercapai', value:`− ${currency(target.carryover)}` },
+          { label:hasTargetObligation ? 'Total pendapatan harus dikejar' : 'Biaya perlu ditutup', value:currency(operationalRequirement) },
+          { label:hasTargetObligation ? 'Sisa yang harus dicapai' : 'Sisa biaya hari ini', value:remainingIncome ? `− ${currency(remainingIncome)}` : currency(0) }
         ].map(item=>`<div class="target-breakdown-item"><small>${item.label}</small><b>${item.value}</b></div>`).join('');
-        const remainingTrips = Math.max(target.tripsGoal-target.trips,0);
-        const tips = [
-          {icon:'fa-flag-checkered',title:target.achieved ? 'Pertahankan margin' : 'Kejar sisa target',text:target.achieved ? 'Order tambahan akan langsung memperbesar keuntungan bersih hari ini.' : `Masih ${currency(target.remaining)} pendapatan untuk menutup seluruh target.`},
-          {icon:target.carryover ? 'fa-arrow-right-arrow-left' : 'fa-circle-check',title:target.carryover ? 'Beban target dibawa' : 'Rollover siap otomatis',text:target.carryover ? `${currency(target.carryover)} berasal dari target hari operasional sebelumnya.` : 'Jika target hari ini belum tercapai, sisanya otomatis menjadi tambahan target pada hari operasional berikutnya.'}
-        ];
-        if (target.tripsGoal) tips.push({icon:'fa-car-side',title:'Target perjalanan',text:remainingTrips ? `Tambahkan sekitar ${remainingTrips} order lagi untuk memenuhi jumlah perjalanan.` : 'Jumlah perjalanan harian sudah terpenuhi.'});
-        $('#targetTips').innerHTML = tips.map(t=>`<div class="tip"><i class="fa-solid ${t.icon}"></i><div><b>${t.title}</b><p>${t.text}</p></div></div>`).join('');
+
+        const remainingTrips = Math.max(target.tripsGoal - target.trips, 0);
+        const tips = [];
+        if (hasTodayTarget) {
+          tips.push({ icon:'fa-bullseye', title:'Target laba hari ini aktif', text:`Target laba ${currency(target.profitGoal)}${target.tripsGoal ? ` dengan sasaran ${target.tripsGoal} order` : ''} hanya berlaku untuk ${selectedDateLabel}.` });
+        } else {
+          tips.push({ icon:'fa-pen-to-square', title:'Tetapkan target laba hari ini', text:'Target belum diatur. Menyimpannya hari ini tidak akan mengubah target, pendapatan, atau pengeluaran pada tanggal sebelumnya.' });
+        }
+        tips.push({ icon:hasPreviousShortfall ? 'fa-clock-rotate-left' : 'fa-circle-check', title:hasPreviousShortfall ? 'Tunggakan target sebelumnya ikut dikejar' : 'Tidak ada tunggakan sebelumnya', text:hasPreviousShortfall ? `${currency(target.carryover)} dibawa dari ${previousDateText}. Nilai ini ditambahkan ke kebutuhan pendapatan hari ini, bukan disalin sebagai target pada tanggal lama.` : 'Pendapatan hari ini cukup menutup biaya dan target laba hari ini.' });
+        if (target.tripsGoal) tips.push({ icon:'fa-car-side', title:'Target perjalanan', text:remainingTrips ? `Perlu sekitar ${remainingTrips} order lagi untuk memenuhi jumlah perjalanan hari ini.` : 'Target jumlah perjalanan hari ini sudah terpenuhi.' });
+        $('#targetTips').innerHTML = tips.slice(0,3).map(t=>`<div class="tip"><i class="fa-solid ${t.icon}"></i><div><b>${t.title}</b><p>${t.text}</p></div></div>`).join('');
+      }
+      function dailyHistoryDates() {
+        const targetDates = Object.keys(state.target.history || {}).filter(validISODate);
+        const transactionDates = state.transactions.map(item => item.date).filter(validISODate);
+        return [...new Set([...targetDates, ...transactionDates])].sort((a,b) => b.localeCompare(a));
+      }
+      function renderHistory() {
+        const dates = dailyHistoryDates();
+        const grid = $('#dailyHistoryGrid');
+        const overview = $('#dailyHistoryOverview');
+        const empty = $('#dailyHistoryEmpty');
+        if (!grid || !overview || !empty) return;
+
+        const rows = dates.map(date => ({ date, plan: targetPlan(date) }));
+        const totalIncome = rows.reduce((sum, row) => sum + row.plan.income, 0);
+        const totalExpense = rows.reduce((sum, row) => sum + row.plan.expense, 0);
+        const targetDays = rows.filter(row => row.plan.baseConfigured).length;
+
+        overview.innerHTML = rows.length ? [
+          { icon:'fa-calendar-check', label:'Hari tercatat', value:`${rows.length} hari`, text:`${targetDays} hari memiliki target tersimpan.` },
+          { icon:'fa-arrow-trend-up', label:'Total pemasukan', value:currency(totalIncome), text:'Akumulasi dari seluruh hari di histori.' },
+          { icon:'fa-wallet', label:'Total pengeluaran', value:currency(totalExpense), text:'Termasuk biaya operasional yang dicatat.' }
+        ].map(item => `<article class="daily-history-overview-card"><span><i class="fa-solid ${item.icon}"></i>${item.label}</span><b>${item.value}</b><p>${item.text}</p></article>`).join('') : '';
+
+        grid.innerHTML = rows.map(({ date, plan }) => {
+          const isToday = date === todayISO();
+          const hasSnapshot = plan.baseConfigured;
+          const displayResult = plan.configured ? plan.finalBalance : plan.netAfterExpense;
+          const resultTone = displayResult > 0 ? 'positive' : (displayResult < 0 ? 'negative' : 'neutral');
+          const resultIcon = displayResult > 0 ? 'fa-arrow-trend-up' : (displayResult < 0 ? 'fa-arrow-trend-down' : 'fa-minus');
+          const dayNumber = new Intl.DateTimeFormat('id-ID', { day:'2-digit' }).format(new Date(`${date}T12:00:00`));
+          const dayLabel = new Intl.DateTimeFormat('id-ID', { weekday:'long' }).format(new Date(`${date}T12:00:00`));
+          const obligation = plan.configured ? plan.minimumIncome : plan.expense;
+          const progress = obligation > 0 ? Math.max(0, Math.min(100, Math.round((plan.income / obligation) * 100))) : (plan.entries.length ? 100 : 0);
+          const status = displayResult > 0
+            ? { label:'Kewajiban tertutup', icon:'fa-circle-check', tone:'positive' }
+            : displayResult < 0
+              ? { label:`Kurang ${currency(Math.abs(displayResult))}`, icon:'fa-clock-rotate-left', tone:'negative' }
+              : { label:plan.configured ? 'Tepat sesuai target' : 'Arus operasional', icon:'fa-circle-dot', tone:'neutral' };
+          const targetValue = hasSnapshot ? currency(plan.profitGoal) : 'Belum diatur';
+          const targetNote = hasSnapshot ? (plan.tripsGoal ? `${plan.tripsGoal} order` : 'Target tersimpan') : 'Tidak ada target';
+          const resultLabel = plan.configured ? 'Hasil akhir hari' : 'Sisa setelah biaya';
+          const resultCaption = plan.configured
+            ? `Pendapatan − pengeluaran − target − kekurangan masuk.`
+            : 'Pendapatan − pengeluaran pada tanggal ini.';
+          const footerText = plan.entries.length
+            ? `${plan.entries.length} transaksi • ${plan.trips} order tercatat`
+            : (hasSnapshot ? 'Target tersimpan, belum ada transaksi.' : 'Belum ada transaksi tercatat.');
+
+          return `<article class="daily-ledger-card is-${resultTone} ${isToday ? 'is-today' : ''}">
+            <header class="daily-ledger-head">
+              <div class="daily-ledger-date">
+                <span class="daily-ledger-date-orb">${dayNumber}</span>
+                <div class="daily-ledger-date-copy"><small>${isToday ? 'Hari ini • ' : ''}${dayLabel}</small><h3>${dateText(date)}</h3></div>
+              </div>
+              <span class="daily-ledger-status is-${status.tone}"><i class="fa-solid ${status.icon}"></i>${status.label}</span>
+            </header>
+            <div class="daily-ledger-hero">
+              <span><i class="fa-solid ${resultIcon}"></i>${resultLabel}</span>
+              <strong>${signedCurrency(displayResult)}</strong>
+              <p>${resultCaption}</p>
+            </div>
+            <div class="daily-ledger-progress-wrap" aria-label="Progres kebutuhan pendapatan ${progress}%">
+              <span class="daily-ledger-progress"><span style="width:${progress}%"></span></span><b>${progress}%</b>
+            </div>
+            <div class="daily-ledger-metrics">
+              <div class="daily-ledger-metric daily-ledger-metric--income"><span><i class="fa-solid fa-arrow-trend-up"></i>Pemasukan</span><b>+ ${currency(plan.income)}</b></div>
+              <div class="daily-ledger-metric daily-ledger-metric--expense"><span><i class="fa-solid fa-arrow-trend-down"></i>Pengeluaran</span><b>− ${currency(plan.expense)}</b></div>
+              <div class="daily-ledger-metric daily-ledger-metric--target"><span><i class="fa-solid fa-bullseye"></i>Target harian</span><b>${targetValue}</b></div>
+              <div class="daily-ledger-metric daily-ledger-metric--carry"><span><i class="fa-solid fa-clock-rotate-left"></i>Kekurangan masuk</span><b>${plan.carryover ? `− ${currency(plan.carryover)}` : '—'}</b></div>
+            </div>
+            <footer class="daily-ledger-footer">
+              <span class="daily-ledger-footer-copy"><i class="fa-solid fa-receipt"></i><b>${footerText}</b></span>
+              <div class="daily-history-actions"><button class="table-action" data-history-open-target="${date}" title="Buka target tanggal ini" aria-label="Buka target tanggal ini"><i class="fa-solid fa-bullseye"></i><span>Target</span></button><button class="table-action" data-history-open-transactions="${date}" title="Lihat transaksi tanggal ini" aria-label="Lihat transaksi tanggal ini"><i class="fa-solid fa-receipt"></i><span>Transaksi</span></button></div>
+            </footer>
+          </article>`;
+        }).join('');
+        empty.hidden = dates.length > 0;
       }
       function renderReports() { const days=[0,-1,-2,-3,-4,-5,-6].map(isoDay); const trans=state.transactions.filter(t=>days.includes(t.date)); const income=trans.filter(t=>t.type==='income').reduce((s,t)=>s+number(t.amount),0); const expenses=trans.filter(t=>t.type==='expense').reduce((s,t)=>s+number(t.amount),0); const net=income-expenses; const trips=trans.filter(t=>t.type==='income'&&!['Bonus / Insentif','Pendapatan Lain'].includes(t.category)).length; const categories={}; trans.filter(t=>t.type==='income').forEach(t=>categories[t.category]=(categories[t.category]||0)+number(t.amount)); const sorted=Object.entries(categories).sort((a,b)=>b[1]-a[1]); const best=sorted[0];
         $('#reportStats').innerHTML=[{label:'Pendapatan 7 hari',value:currency(income),text:'Seluruh pemasukan yang dicatat.'},{label:'Pengeluaran 7 hari',value:currency(expenses),text:`${income?Math.round((expenses/income)*100):0}% dari total pendapatan.`},{label:'Bersih rata-rata',value:currency(net/7),text:`${trips} perjalanan tercatat dalam 7 hari.`}].map(s=>`<article class="glass-card report-stat"><span class="stat-label">${s.label}</span><div class="report-value">${s.value}</div><p>${s.text}</p></article>`).join('');
         const max=Math.max(...sorted.map(([,v])=>v),1); $('#incomeSourceBars').innerHTML=sorted.length?sorted.slice(0,6).map(([k,v])=>`<div class="mini-bar-row"><span class="mini-bar-label">${escapeHtml(k)}</span><span class="mini-bar-track"><span class="mini-bar-fill" style="width:${(v/max)*100}%"></span></span><span class="mini-bar-value">${shortCurrency(v)}</span></div>`).join(''):`<div class="empty-state"><i class="fa-solid fa-chart-simple"></i><b>Belum ada data pendapatan.</b><p>Catat transaksi untuk melihat komposisi.</p></div>`;
         const insights=[{icon:'fa-ranking-star',title:best?`Sumber terbaik: ${best[0]}`:'Belum ada sumber pendapatan',text:best?`${currency(best[1])} tercatat dari kategori ini dalam 7 hari terakhir.`:'Mulai catat pendapatan untuk melihat sumber paling produktif.'},{icon:'fa-chart-line',title:trans.length ? (net>=0?'Arus kas 7 hari positif':'Arus kas perlu perhatian') : 'Belum ada arus kas tercatat',text:trans.length ? (net>=0?`Pendapatan bersih mencapai ${currency(net)} setelah seluruh biaya.`:`Pengeluaran melebihi pendapatan sebesar ${currency(Math.abs(net))}.`) : 'Catat transaksi untuk melihat evaluasi keuangan mingguan.'},{icon:'fa-route',title:`Rata-rata ${Math.round(trips/7)} order per hari`,text:'Gunakan angka ini sebagai acuan saat menentukan target baru.'}]; $('#reportInsights').innerHTML=insights.map(i=>`<div class="insight"><span class="insight-icon"><i class="fa-solid ${i.icon}"></i></span><div><b>${i.title}</b><p>${i.text}</p></div></div>`).join(''); }
-      function renderAll() { setProfileUI(); renderHeader(); renderDashboard(); renderTransactions(); renderTarget(); renderReports(); }
+      function renderAll() { setProfileUI(); renderHeader(); renderDashboard(); renderTransactions(); renderTarget(); renderHistory(); renderReports(); }
 
-      function setPage(page) { $$('.page').forEach(el=>el.classList.toggle('active',el.id===`${page}Page`)); $$('.nav-item').forEach(el=>el.classList.toggle('active',el.dataset.page===page)); const meta=PAGE_META[page]; $('#pageEyebrow').textContent=meta.eyebrow; $('#pageTitle').textContent=meta.title(); closeSidebar(); window.scrollTo({top:0,behavior:'smooth'}); }
+      function setPage(page) { if (page === 'target') selectedTargetDate = todayISO(); $$('.page').forEach(el=>el.classList.toggle('active',el.id===`${page}Page`)); $$('.nav-item').forEach(el=>el.classList.toggle('active',el.dataset.page===page)); const meta=PAGE_META[page]; $('#pageEyebrow').textContent=meta.eyebrow; $('#pageTitle').textContent=meta.title(); if (page === 'target') renderTarget(); closeSidebar(); window.scrollTo({top:0,behavior:'smooth'}); }
       function closeSidebar() { $('#sidebar').classList.remove('open'); $('#mobileOverlay').classList.remove('open'); }
       function fillCategories(type, selected) { const select=$('#transactionCategory'); const cats=type==='income'?INCOME_CATEGORIES:EXPENSE_CATEGORIES; select.innerHTML=cats.map(c=>`<option value="${escapeHtml(c)}" ${selected===c?'selected':''}>${escapeHtml(c)}</option>`).join(''); }
-      function openModal(name) { const modal=$(`#${name}Modal`); if(!modal) return; if(name==='transaction') { $('#transactionForm').reset(); $('#transactionType').value='income'; fillCategories('income'); $('#transactionDate').value=todayISO(); setCurrencyField($('#transactionAmount'), ''); } if(name==='target') { const config=targetConfigForDate(todayISO()); setCurrencyField($('#targetProfitGoal'), config.profitGoal); $('#targetTrips').value=config.trips || ''; $('#targetMessage').value=config.message||''; } modal.classList.add('open'); setTimeout(()=>modal.querySelector('input,select,textarea,button')?.focus(),50); }
+      function loadTargetForm(date) {
+        const selectedDate = validISODate(date) ? date : todayISO();
+        const config = targetConfigForDate(selectedDate);
+        $('#targetFormDate').value = selectedDate;
+        setCurrencyField($('#targetProfitGoal'), config.exists ? config.profitGoal : '');
+        $('#targetTrips').value = config.exists && config.trips ? config.trips : '';
+        $('#targetMessage').value = config.exists ? config.message : '';
+        const status = $('#targetFormStatus');
+        if (status) {
+          status.className = `target-form-status ${config.exists ? 'is-saved' : 'is-empty'}`;
+          status.textContent = config.exists
+            ? `Target ${dateText(selectedDate)} sudah tersimpan dan hanya berlaku untuk tanggal ini.`
+            : `Belum ada target untuk ${dateText(selectedDate)}. Form boleh dibiarkan kosong atau diisi khusus tanggal ini.`;
+        }
+        $('#clearTargetDateBtn').hidden = !config.exists;
+      }
+      function openModal(name) {
+        const modal=$(`#${name}Modal`);
+        if(!modal) return;
+        if(name==='transaction') {
+          $('#transactionForm').reset();
+          $('#transactionType').value='income';
+          fillCategories('income');
+          $('#transactionDate').value=todayISO();
+          setCurrencyField($('#transactionAmount'), '');
+        }
+        if(name==='target') loadTargetForm(selectedTargetDate);
+        modal.classList.add('open');
+        setTimeout(()=>modal.querySelector('input,select,textarea,button')?.focus(),50);
+      }
       function closeModal(name) { $(`#${name}Modal`)?.classList.remove('open'); }
+      function openTargetEditor(date = todayISO()) {
+        selectedTargetDate = validISODate(date) ? date : todayISO();
+        openModal('target');
+      }
       async function deleteTransaction(id) {
         const item = state.transactions.find(t => t.id === id);
         if (!item) return;
@@ -852,6 +1271,8 @@
       $$('[data-page-jump]').forEach(btn=>btn.addEventListener('click',()=>setPage(btn.dataset.pageJump)));
       $('#menuToggle').addEventListener('click',()=>{ $('#sidebar').classList.toggle('open'); $('#mobileOverlay').classList.toggle('open'); }); $('#mobileOverlay').addEventListener('click',closeSidebar);
       $$('[data-open-modal]').forEach(btn=>btn.addEventListener('click',()=>openModal(btn.dataset.openModal))); $('#quickAddBtn').addEventListener('click',()=>openModal('transaction'));
+      $('#openTodayTargetBtn')?.addEventListener('click', () => openTargetEditor(todayISO()));
+      $('#manageTargetDatesBtn')?.addEventListener('click', () => openTargetEditor(todayISO()));
       $$('[data-close-modal]').forEach(btn=>btn.addEventListener('click',()=>closeModal(btn.dataset.closeModal)));
       $('#toastClose').addEventListener('click', hideToast);
       $('#confirmationCancelBtn').addEventListener('click', () => closeConfirmation(false));
@@ -882,19 +1303,89 @@
         closeModal('transaction');
         showToast('Transaksi tersimpan', `${type==='income'?'Pendapatan':'Pengeluaran'} ${currency(transaction.amount)} telah dicatat.`, 'success');
       });
-      $('#targetForm').addEventListener('submit',event=>{
+      $('#targetForm').addEventListener('submit',async event=>{
         event.preventDefault();
         formatCurrencyField($('#targetProfitGoal'));
+        const date = $('#targetFormDate').value;
         const profitGoal = number($('#targetProfitGoal').value);
         const trips = Math.max(0, number($('#targetTrips').value));
         const message = $('#targetMessage').value.trim();
-        const date = todayISO();
-        if (profitGoal <= 0) { showToast('Target belum disimpan', 'Masukkan target keuntungan harian lebih dari Rp0.', 'warning'); focusInput('#targetProfitGoal'); return; }
-        state.target = { ...state.target, profitGoal, trips, message, startDate:state.target.startDate || date, history:{ ...(state.target.history || {}), [date]:{ profitGoal, trips, message } } };
-        persist();
-        renderAll();
-        closeModal('target');
-        showToast('Target keuntungan disimpan', 'Target pendapatan kini menghitung biaya hari ini, keuntungan, dan kekurangan sebelumnya.', 'success');
+        if (!validISODate(date)) { showToast('Tanggal belum dipilih', 'Pilih tanggal target terlebih dahulu.', 'warning'); focusInput('#targetFormDate'); return; }
+        const hasValue = profitGoal > 0 || trips > 0;
+        const existing = targetConfigForDate(date);
+        if (!hasValue) {
+          if (!existing.exists) {
+            selectedTargetDate = date;
+            closeModal('target');
+            renderAll();
+            showToast('Target tetap kosong', `Tidak ada target yang disimpan untuk ${dateText(date)}.`, 'info');
+            return;
+          }
+          const approved = await requestConfirmation({
+            title: 'Kosongkan target tanggal ini?',
+            message: `Target ${dateText(date, true)} akan dihapus. Riwayat tanggal lain tidak berubah, tetapi perhitungan kekurangan setelah tanggal ini dapat menyesuaikan.`,
+            confirmLabel: 'Kosongkan target',
+            icon: 'fa-eraser',
+            tone: 'danger'
+          });
+          if (!approved) return;
+          delete state.target.history[date];
+          state.target = normalizeTarget({ ...state.target, history:{ ...(state.target.history || {}) } }, state.transactions);
+          selectedTargetDate = date;
+          persist(); renderAll(); closeModal('target');
+          showToast('Target dikosongkan', `Tidak ada target tersimpan untuk ${dateText(date)}.`, 'success');
+          return;
+        }
+        state.target = normalizeTarget({
+          ...state.target,
+          profitGoal,
+          trips,
+          message,
+          ledgerVersion:TARGET_LEDGER_SCHEMA_VERSION,
+          history:{ ...(state.target.history || {}), [date]:{ profitGoal, trips, message, savedAt:new Date().toISOString() } }
+        }, state.transactions);
+        selectedTargetDate = date;
+        persist(); renderAll(); closeModal('target');
+        showToast('Target harian disimpan', `Target ${dateText(date)} tersimpan khusus untuk tanggal tersebut.`, 'success');
+      });
+      $('#targetFormDate').addEventListener('change', event => loadTargetForm(event.target.value));
+      $('#clearTargetDateBtn').addEventListener('click', async () => {
+        const date = $('#targetFormDate').value;
+        const existing = targetConfigForDate(date);
+        if (!existing.exists) return;
+        const approved = await requestConfirmation({
+          title: 'Kosongkan target tanggal ini?',
+          message: `Target ${dateText(date, true)} akan dihapus. Target pada tanggal lain tetap aman.`,
+          confirmLabel: 'Kosongkan target',
+          icon: 'fa-eraser',
+          tone: 'danger'
+        });
+        if (!approved) return;
+        delete state.target.history[date];
+        state.target = normalizeTarget({ ...state.target, history:{ ...(state.target.history || {}) } }, state.transactions);
+        selectedTargetDate = date;
+        persist(); renderAll(); loadTargetForm(date);
+        showToast('Target dikosongkan', `Target ${dateText(date)} telah dihapus tanpa mengubah tanggal lain.`, 'success');
+      });
+      $('#dailyHistoryGrid').addEventListener('click', event => {
+        const targetButton = event.target.closest('[data-history-open-target]');
+        const transactionsButton = event.target.closest('[data-history-open-transactions]');
+        if (targetButton) {
+          openTargetEditor(targetButton.dataset.historyOpenTarget);
+          return;
+        }
+        if (transactionsButton) {
+          $('#transactionDateFilter').value = transactionsButton.dataset.historyOpenTransactions;
+          activeFilter = 'all';
+          $$('#transactionFilters .filter-button').forEach(button => button.classList.toggle('active', button.dataset.filter === 'all'));
+          setPage('transactions');
+          renderTransactions();
+        }
+      });
+      $('#historyTodayBtn').addEventListener('click', () => {
+        selectedTargetDate = todayISO();
+        setPage('target');
+        renderTarget();
       });
       $('#transactionFilters').addEventListener('click',event=>{ const btn=event.target.closest('.filter-button'); if(!btn) return; activeFilter=btn.dataset.filter; $$('#transactionFilters .filter-button').forEach(b=>b.classList.toggle('active',b===btn)); renderTransactions(); });
       $('#transactionDateFilter').addEventListener('change',renderTransactions); $('#clearDateFilter').addEventListener('click',()=>{ $('#transactionDateFilter').value=''; renderTransactions(); });
@@ -926,6 +1417,7 @@
         try { localStorage.removeItem(STORAGE_KEY); localStorage.removeItem(LEGACY_STORAGE_KEY); } catch (error) {}
         persist();
         activeFilter = 'all';
+        selectedTargetDate = todayISO();
         $('#transactionDateFilter').value = '';
         renderAll();
         setPage('dashboard');
